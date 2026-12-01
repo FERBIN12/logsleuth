@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LogSleuth: incident investigator that has to show its evidence</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand"><span class="logo">LS</span><div><h1>LogSleuth</h1>
+  <p>A multi-agent incident investigator for robot and service logs. Every root-cause claim must cite real log lines, and plain code (not a model) checks each one.</p></div></div>
+  <div id="status" class="pill">loading Python in your browser...</div>
+</header>
+
+<main>
+<section class="col">
+  <div class="card">
+    <h2><span class="n">1</span> Log bundle</h2>
+    <div class="tabs" id="srcTabs">
+      <button data-t="gen" class="on">Synthetic fault</button>
+      <button data-t="up">Upload files</button>
+      <button data-t="paste">Paste</button>
+    </div>
+    <div class="tab" id="t-gen">
+      <p class="hint">A seeded generator writes ~10 minutes of a mobile robot's logs (syslog, ROS 2, app, metrics) with one injected fault, red herrings and consequence lines. Ground truth stays hidden until the report is in.</p>
+      <div class="row"><label>Fault <select id="ftype"><option value="">random</option></select></label>
+      <label>Seed <input id="seed" type="number" value="7" min="0"></label>
+      <button id="genBtn" class="sec">Generate</button></div>
+    </div>
+    <div class="tab hidden" id="t-up">
+      <p class="hint">Pick one or more log files (syslog, ROS 2 log, ISO-8601 app log, metrics). Nothing leaves your browser in heuristic mode.</p>
+      <input id="files" type="file" multiple>
+    </div>
+    <div class="tab hidden" id="t-paste">
+      <div class="row"><label>File name <input id="pname" value="app.log"></label><button id="pasteBtn" class="sec">Add file</button></div>
+      <textarea id="ptext" rows="6" placeholder="2026-12-01T10:00:00.123Z ERROR [recorder] cannot write ..."></textarea>
+    </div>
+    <div id="bundleInfo" class="hint"></div>
+  </div>
+
+  <div class="card">
+    <h2><span class="n">2</span> Investigator</h2>
+    <label class="radio"><input type="radio" name="prov" value="heuristic" checked> <span><b>Rules agent</b> (no LLM, runs here, instant)</span></label>
+    <label class="radio"><input type="radio" name="prov" value="openai"> <span><b>LLM agent</b>, any OpenAI-compatible endpoint (bring your own key)</span></label>
+    <div id="byok" class="hidden">
+      <div class="row"><label>Base URL <input id="burl" value="https://api.openai.com/v1"></label><label>Model <input id="model" value="gpt-4o-mini"></label></div>
+      <label>API key <input id="key" type="password" autocomplete="off" placeholder="kept in this tab only, sent only to the base URL"></label>
+    </div>
+    <div class="row"><label>Max agent steps <input id="steps" type="number" value="8" min="1" max="20"></label>
+    <button id="runBtn" disabled>Investigate</button></div>
+  </div>
+
+  <div class="card">
+    <h2><span class="n">3</span> Try to fool the Verifier</h2>
+    <p class="hint">Write a claim the way an LLM might, then see what the deterministic Verifier does with it.</p>
+    <div class="row wrap"><button class="sec" data-preset="ghost">Made-up line</button><button class="sec" data-preset="misquote">Misquote</button><button class="sec" data-preset="consequence">Blame a consequence</button><button class="sec" data-preset="truth">The real cause</button></div>
+    <textarea id="claim" rows="8" spellcheck="false"></textarea>
+    <button id="verBtn" class="sec" disabled>Verify claim</button>
+    <div id="verOut"></div>
+  </div>
+</section>
+
+<section class="col wide">
+  <div class="card" id="report"><h2>Report</h2><p class="hint">Generate or load a bundle, then press Investigate.</p></div>
+  <div class="card"><h2>Bundle</h2><div class="tabs" id="fileTabs"></div><div id="viewer" class="viewer"></div>
+    <div class="legend"><span class="k root"></span>verified root evidence <span class="k ff"></span>first fault <span class="k cons"></span>consequence (ground truth) <span class="k bad"></span>rejected citation</div></div>
+  <div class="card"><h2>Measured results (real runs, committed in docs/runs)</h2><div id="evals" class="hint">loading...</div></div>
+</section>
+</main>
+
+<footer>
+Built with Claude Code (an AI coding agent) running as Ferbin's hackathon agent, for the Zyrelyx Global AI Hackathon, Dec 2026. MIT license.
+Runs on <a href="https://pyodide.org">Pyodide</a> (MPL-2.0). <a href="https://github.com/FERBIN12/logsleuth">Source on GitHub</a>.
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

@@ -45,6 +45,17 @@ Each claim from the Hypothesizer looks like `{"fault_type", "summary", "evidence
 
 Claims with no verified citation are **dropped**, and the report says why. If no claim survives, the report says so; it does not fall back to a guess. Citation precision (verified citations divided by all citations) is tracked for every run.
 
+## Live demo
+
+**https://ferbin12.github.io/logsleuth/** runs the same Python package in your browser (Pyodide in a Web Worker, no server):
+
+- generate a synthetic fault bundle (or upload / paste your own logs) and run the rules agent instantly;
+- switch to the LLM agent with any OpenAI-compatible endpoint and your own key (the key stays in the tab and is sent only to that endpoint; a local Ollama at `http://localhost:11434/v1` works too);
+- **Try to fool the Verifier**: hand-write a claim (made-up line, misquote, blaming a consequence) and watch plain code reject or demote it;
+- every cited line is highlighted in the bundle viewer, and the committed eval runs are shown next to it.
+
+The web app is `web/` (`index.html`, `app.js`, `worker.js`, `bridge.py`). It fetches the `logsleuth/` sources at load time, so the browser and the CLI run identical code. To run it locally: `python -m http.server` in the repo root, then open http://localhost:8000/.
+
 ## Quickstart
 
 ```bash
@@ -88,11 +99,12 @@ Honest caveats:
 
 - Python standard library (PSF License); tests use [pytest](https://pytest.org) (MIT).
 - [Ollama](https://ollama.com) (MIT) for local model serving.
+- [Pyodide](https://pyodide.org) (MPL-2.0), loaded from the jsDelivr CDN, runs the package in the browser.
 - [Qwen2.5](https://github.com/QwenLM/Qwen2.5) models by the Qwen team, Alibaba Cloud. qwen2.5:3b is released under the Qwen Research License (non-commercial terms), and qwen2.5:1.5b under Apache 2.0. Check the model license before commercial use.
 
 ## AI disclosure
 
-Built with AI assistance: this project was written with Claude Code (Anthropic's AI coding agent) directed by Ferbin, during the Zyrelyx Global AI Hackathon sprint (Dec 1-7, 2026).
+Built with Claude Code (Anthropic's AI coding agent) running as Ferbin's hackathon agent: Ferbin set the goal and the ground rules; Claude Code picked the idea, wrote the code, and checked every number by running it. All code was written during the Zyrelyx Global AI Hackathon sprint (Dec 1-7, 2026).
 
 ## License
 
