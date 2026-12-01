@@ -29,3 +29,6 @@ STATE.md
 # generated bundles (small curated samples live in samples/)
 bundles/
 generated/
+
+# demo video build dir
+video/

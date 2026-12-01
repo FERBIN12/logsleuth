@@ -72,7 +72,7 @@ function renderReport() {
   }
   if (t) {
     const ok = rc && rc.claim.fault_type === t.fault_type && rc.claim.evidence.some((e) => t.root_line_ids.includes(String(e.line_id)));
-    h += `<div class="truth ${ok ? "good" : "badt"}">Ground truth: <b>${esc(t.fault_type)}</b> at ${t.root_line_ids.map(esc).join(", ")} &rarr; ${ok ? "correct (type and root line)" : "miss"}</div>`;
+    h += `<div class="truth ${ok ? "good" : "badt"}">Ground truth: <b>${esc(t.fault_type)}</b> at ${t.root_line_ids.map(esc).join(", ")} &rarr; ${ok ? "correct (type and root line)" : (rc && rc.claim.fault_type === t.fault_type ? "right fault type, but the root line was not cited (top-1 miss)" : "miss")}</div>`;
   }
   const ff = r.first_fault;
   h += `<div class="stats"><div><b>${r.citations_verified}/${r.citations_total}</b>citations verified</div><div><b>${r.tool_calls}</b>tool calls</div>
