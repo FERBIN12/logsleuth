@@ -54,6 +54,10 @@ Claims with no verified citation are **dropped**, and the report says why. If no
 - **Try to fool the Verifier**: hand-write a claim (made-up line, misquote, blaming a consequence) and watch plain code reject or demote it;
 - every cited line is highlighted in the bundle viewer, and the committed eval runs are shown next to it.
 
+![LogSleuth report: verified root cause, ground-truth check, verifier verdicts and evidence timeline](docs/img/report.png)
+
+![Try to fool the Verifier: a claim that blames a line written after the first fault is demoted to CONSEQUENCE; the bundle viewer highlights consequence lines](docs/img/verifier.png)
+
 The web app is `web/` (`index.html`, `app.js`, `worker.js`, `bridge.py`). It fetches the `logsleuth/` sources at load time, so the browser and the CLI run identical code. To run it locally: `python -m http.server` in the repo root, then open http://localhost:8000/.
 
 ## Quickstart
@@ -94,6 +98,7 @@ Honest caveats:
 - The HeuristicProvider's rules were written against this generator's fault taxonomy, so its score is an upper bound on synthetic data, not a claim about real-world logs. It shows that the tool + Verifier pipeline works end to end, and the ablation shows what the order check adds.
 - With a small local model (qwen2.5:3b), the agent beats the single-prompt baseline on top-1 (0.4 vs 0.15) and on citation precision (0.667 vs 0.138), but it is far below the rule-based provider. Turning the verifier off gives a higher fault-type accuracy (0.65 vs 0.45) but a lower top-1 (0.25). The verifier throws out right-type claims whose citations do not check out, and it does not swap in a guess. That trade is on purpose.
 - The bundles are synthetic. Real incident logs are messier.
+- The Verifier checks that a citation exists, that the quote matches, and causal order. It does not check that the cited line fits the claimed fault type: in a browser test, qwen2.5:3b cited the true root line (a lidar dropout) but labelled it `dns_failure`, and that claim verified. A type-consistency check that is not tuned to the generator is the next step.
 
 ## Credits
 
