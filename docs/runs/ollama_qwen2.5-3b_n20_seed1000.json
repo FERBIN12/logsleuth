@@ -1,0 +1,897 @@
+{
+  "meta": {
+    "command": "python -m logsleuth eval --provider ollama --model qwen2.5:3b --n 20 --seed 1000 --time-limit 2100 --name ollama_qwen2.5-3b_n20_seed1000",
+    "provider": "ollama",
+    "model": "qwen2.5:3b",
+    "seed": 1000,
+    "requested": 20,
+    "max_steps": 8,
+    "timestamp_utc": "2026-12-01T06:55:31Z",
+    "python": "3.12.3",
+    "wall_s": 748.4
+  },
+  "summary": {
+    "n_bundles": 20,
+    "agent": {
+      "top1_accuracy": 0.4,
+      "type_accuracy": 0.45,
+      "consequence_confusion_rate": 0.05,
+      "answered_rate": 0.6,
+      "citation_precision": 0.667,
+      "latency_mean_s": 22.806,
+      "latency_median_s": 20.615,
+      "llm_calls_mean": 9.45,
+      "tokens_mean": 12093.5,
+      "retries_total": 0,
+      "json_repairs_total": 12,
+      "provider_failures_total": 3,
+      "claims_demoted_total": 6,
+      "claims_dropped_total": 22
+    },
+    "agent_no_verifier": {
+      "top1_accuracy": 0.25,
+      "type_accuracy": 0.65,
+      "consequence_confusion_rate": 0.1,
+      "answered_rate": 0.85
+    },
+    "baseline": {
+      "top1_accuracy": 0.15,
+      "type_accuracy": 0.4,
+      "consequence_confusion_rate": 0.05,
+      "answered_rate": 0.9,
+      "citation_precision": 0.138,
+      "latency_mean_s": 14.609,
+      "latency_median_s": 12.43,
+      "llm_calls_mean": 1.1,
+      "tokens_mean": 10002.0
+    }
+  },
+  "rows": [
+    {
+      "seed": 1000,
+      "fault_type": "deadlock_timeout",
+      "agent": {
+        "answered": true,
+        "type_correct": true,
+        "correct": true,
+        "consequence_confusion": false,
+        "predicted": "deadlock_timeout",
+        "citations_total": 4,
+        "citations_verified": 4,
+        "dropped": 0,
+        "demoted": 0,
+        "llm_calls": 9,
+        "tokens": 12026,
+        "retries": 0,
+        "json_repairs": 0,
+        "failures": 0,
+        "tool_calls": 8,
+        "latency_s": 20.612,
+        "errors": []
+      },
+      "agent_no_verifier": {
+        "answered": true,
+        "type_correct": true,
+        "correct": true,
+        "consequence_confusion": false
+      },
+      "baseline": {
+        "answered": true,
+        "type_correct": false,
+        "correct": false,
+        "consequence_confusion": false,
+        "predicted": "disk_full",
+        "citations_total": 1,
+        "citations_verified": 0,
+        "llm_calls": 1,
+        "tokens": 6064,
+        "latency_s": 17.739,
+        "error": null
+      }
+    },
+    {
+      "seed": 1001,
+      "fault_type": "disk_full",
+      "agent": {
+        "answered": true,
+        "type_correct": true,
+        "correct": true,
+        "consequence_confusion": false,
+        "predicted": "disk_full",
+        "citations_total": 5,
+        "citations_verified": 5,
+        "dropped": 0,
+        "demoted": 1,
+        "llm_calls": 9,
+        "tokens": 11191,
+        "retries": 0,
+        "json_repairs": 0,
+        "failures": 0,
+        "tool_calls": 7,
+        "latency_s": 21.919,
+        "errors": []
+      },
+      "agent_no_verifier": {
+        "answered": true,
+        "type_correct": true,
+        "correct": true,
+        "consequence_confusion": false
+      },
+      "baseline": {
+        "answered": true,
+        "type_correct": true,
+        "correct": false,
+        "consequence_confusion": false,
+        "predicted": "disk_full",
+        "citations_total": 5,
+        "citations_verified": 0,
+        "llm_calls": 1,
+        "tokens": 11242,
+        "latency_s": 19.308,
+        "error": null
+      }
+    },
+    {
+      "seed": 1002,
+      "fault_type": "dns_failure",
+      "agent": {
+        "answered": false,
+        "type_correct": false,
+        "correct": false,
+        "consequence_confusion": false,
+        "predicted": null,
+        "citations_total": 5,
+        "citations_verified": 0,
+        "dropped": 3,
+        "demoted": 0,
+        "llm_calls": 9,
+        "tokens": 11966,
+        "retries": 0,
+        "json_repairs": 0,
+        "failures": 0,
+        "tool_calls": 9,
+        "latency_s": 19.739,
+        "errors": []
+      },
+      "agent_no_verifier": {
+        "answered": true,
+        "type_correct": true,
+        "correct": false,
+        "consequence_confusion": false
+      },
+      "baseline": {
+        "answered": true,
+        "type_correct": true,
+        "correct": false,
+        "consequence_confusion": false,
+        "predicted": "dns_failure",
+        "citations_total": 11,
+        "citations_verified": 0,
+        "llm_calls": 1,
+        "tokens": 10023,
+        "latency_s": 18.437,
+        "error": null
+      }
+    },
+    {
+      "seed": 1003,
+      "fault_type": "lidar_dropout",
+      "agent": {
+        "answered": true,
+        "type_correct": true,
+        "correct": true,
+        "consequence_confusion": false,
+        "predicted": "lidar_dropout",
+        "citations_total": 4,
+        "citations_verified": 4,
+        "dropped": 0,
+        "demoted": 0,
+        "llm_calls": 9,
+        "tokens": 10769,
+        "retries": 0,
+        "json_repairs": 0,
+        "failures": 0,
+        "tool_calls": 9,
+        "latency_s": 20.618,
+        "errors": []
+      },
+      "agent_no_verifier": {
+        "answered": true,
+        "type_correct": true,
+        "correct": false,
+        "consequence_confusion": false
+      },
+      "baseline": {
+        "answered": true,
+        "type_correct": true,
+        "correct": true,
+        "consequence_confusion": false,
+        "predicted": "lidar_dropout",
+        "citations_total": 1,
+        "citations_verified": 1,
+        "llm_calls": 1,
+        "tokens": 5566,
+        "latency_s": 8.073,
+        "error": null
+      }
+    },
+    {
+      "seed": 1004,
+      "fault_type": "motor_overcurrent",
+      "agent": {
+        "answered": true,
+        "type_correct": true,
+        "correct": true,
+        "consequence_confusion": false,
+        "predicted": "motor_overcurrent",
+        "citations_total": 2,
+        "citations_verified": 2,
+        "dropped": 1,
+        "demoted": 1,
+        "llm_calls": 9,
+        "tokens": 11019,
+        "retries": 0,
+        "json_repairs": 0,
+        "failures": 0,
+        "tool_calls": 8,
+        "latency_s": 18.563,
+        "errors": []
+      },
+      "agent_no_verifier": {
+        "answered": true,
+        "type_correct": true,
+        "correct": false,
+        "consequence_confusion": false
+      },
+      "baseline": {
+        "answered": true,
+        "type_correct": true,
+        "correct": true,
+        "consequence_confusion": false,
+        "predicted": "motor_overcurrent",
+        "citations_total": 1,
+        "citations_verified": 1,
+        "llm_calls": 1,
+        "tokens": 9781,
+        "latency_s": 10.407,
+        "error": null
+      }
+    },
+    {
+      "seed": 1005,
+      "fault_type": "oom_kill",
+      "agent": {
+        "answered": true,
+        "type_correct": true,
+        "correct": true,
+        "consequence_confusion": false,
+        "predicted": "oom_kill",
+        "citations_total": 1,
+        "citations_verified": 1,
+        "dropped": 2,
+        "demoted": 0,
+        "llm_calls": 9,
+        "tokens": 10507,
+        "retries": 0,
+        "json_repairs": 0,
+        "failures": 0,
+        "tool_calls": 8,
+        "latency_s": 18.478,
+        "errors": []
+      },
+      "agent_no_verifier": {
+        "answered": true,
+        "type_correct": true,
+        "correct": false,
+        "consequence_confusion": false
+      },
+      "baseline": {
+        "answered": true,
+        "type_correct": false,
+        "correct": false,
+        "consequence_confusion": false,
+        "predicted": "disk_full",
+        "citations_total": 1,
+        "citations_verified": 0,
+        "llm_calls": 1,
+        "tokens": 10474,
+        "latency_s": 10.878,
+        "error": null
+      }
+    },
+    {
+      "seed": 1006,
+      "fault_type": "thermal_throttle",
+      "agent": {
+        "answered": true,
+        "type_correct": false,
+        "correct": false,
+        "consequence_confusion": true,
+        "predicted": "deadlock_timeout",
+        "citations_total": 5,
+        "citations_verified": 5,
+        "dropped": 0,
+        "demoted": 0,
+        "llm_calls": 9,
+        "tokens": 12213,
+        "retries": 0,
+        "json_repairs": 0,
+        "failures": 0,
+        "tool_calls": 10,
+        "latency_s": 23.04,
+        "errors": []
+      },
+      "agent_no_verifier": {
+        "answered": true,
+        "type_correct": false,
+        "correct": false,
+        "consequence_confusion": false
+      },
+      "baseline": {
+        "answered": false,
+        "type_correct": false,
+        "correct": false,
+        "consequence_confusion": false,
+        "predicted": null,
+        "citations_total": 0,
+        "citations_verified": 0,
+        "llm_calls": 2,
+        "tokens": 20622,
+        "latency_s": 30.159,
+        "error": "invalid JSON after 2 attempts: could not repair JSON"
+      }
+    },
+    {
+      "seed": 1007,
+      "fault_type": "tls_expiry",
+      "agent": {
+        "answered": true,
+        "type_correct": true,
+        "correct": true,
+        "consequence_confusion": false,
+        "predicted": "tls_expiry",
+        "citations_total": 4,
+        "citations_verified": 4,
+        "dropped": 2,
+        "demoted": 0,
+        "llm_calls": 9,
+        "tokens": 11285,
+        "retries": 0,
+        "json_repairs": 0,
+        "failures": 0,
+        "tool_calls": 9,
+        "latency_s": 18.718,
+        "errors": []
+      },
+      "agent_no_verifier": {
+        "answered": true,
+        "type_correct": true,
+        "correct": true,
+        "consequence_confusion": false
+      },
+      "baseline": {
+        "answered": true,
+        "type_correct": true,
+        "correct": false,
+        "consequence_confusion": false,
+        "predicted": "tls_expiry",
+        "citations_total": 1,
+        "citations_verified": 0,
+        "llm_calls": 1,
+        "tokens": 5519,
+        "latency_s": 8.001,
+        "error": null
+      }
+    },
+    {
+      "seed": 1008,
+      "fault_type": "battery_brownout",
+      "agent": {
+        "answered": true,
+        "type_correct": false,
+        "correct": false,
+        "consequence_confusion": false,
+        "predicted": "motor_overcurrent",
+        "citations_total": 8,
+        "citations_verified": 8,
+        "dropped": 0,
+        "demoted": 2,
+        "llm_calls": 10,
+        "tokens": 14006,
+        "retries": 0,
+        "json_repairs": 1,
+        "failures": 0,
+        "tool_calls": 7,
+        "latency_s": 32.197,
+        "errors": []
+      },
+      "agent_no_verifier": {
+        "answered": true,
+        "type_correct": false,
+        "correct": false,
+        "consequence_confusion": false
+      },
+      "baseline": {
+        "answered": true,
+        "type_correct": false,
+        "correct": false,
+        "consequence_confusion": false,
+        "predicted": "disk_full",
+        "citations_total": 1,
+        "citations_verified": 0,
+        "llm_calls": 1,
+        "tokens": 10218,
+        "latency_s": 10.205,
+        "error": null
+      }
+    },
+    {
+      "seed": 1009,
+      "fault_type": "clock_skew",
+      "agent": {
+        "answered": true,
+        "type_correct": true,
+        "correct": false,
+        "consequence_confusion": false,
+        "predicted": "clock_skew",
+        "citations_total": 4,
+        "citations_verified": 4,
+        "dropped": 0,
+        "demoted": 1,
+        "llm_calls": 9,
+        "tokens": 11228,
+        "retries": 0,
+        "json_repairs": 0,
+        "failures": 0,
+        "tool_calls": 7,
+        "latency_s": 18.892,
+        "errors": []
+      },
+      "agent_no_verifier": {
+        "answered": true,
+        "type_correct": true,
+        "correct": false,
+        "consequence_confusion": false
+      },
+      "baseline": {
+        "answered": true,
+        "type_correct": false,
+        "correct": false,
+        "consequence_confusion": false,
+        "predicted": "disk_full",
+        "citations_total": 1,
+        "citations_verified": 1,
+        "llm_calls": 1,
+        "tokens": 5298,
+        "latency_s": 7.59,
+        "error": null
+      }
+    },
+    {
+      "seed": 1010,
+      "fault_type": "config_typo",
+      "agent": {
+        "answered": false,
+        "type_correct": false,
+        "correct": false,
+        "consequence_confusion": false,
+        "predicted": null,
+        "citations_total": 0,
+        "citations_verified": 0,
+        "dropped": 0,
+        "demoted": 0,
+        "llm_calls": 11,
+        "tokens": 15102,
+        "retries": 0,
+        "json_repairs": 3,
+        "failures": 1,
+        "tool_calls": 8,
+        "latency_s": 28.614,
+        "errors": [
+          "no claims produced"
+        ]
+      },
+      "agent_no_verifier": {
+        "answered": false,
+        "type_correct": false,
+        "correct": false,
+        "consequence_confusion": false
+      },
+      "baseline": {
+        "answered": true,
+        "type_correct": false,
+        "correct": false,
+        "consequence_confusion": false,
+        "predicted": "clock_skew",
+        "citations_total": 2,
+        "citations_verified": 0,
+        "llm_calls": 1,
+        "tokens": 6666,
+        "latency_s": 9.396,
+        "error": null
+      }
+    },
+    {
+      "seed": 1011,
+      "fault_type": "dds_partition",
+      "agent": {
+        "answered": true,
+        "type_correct": false,
+        "correct": false,
+        "consequence_confusion": false,
+        "predicted": "dns_failure",
+        "citations_total": 4,
+        "citations_verified": 4,
+        "dropped": 0,
+        "demoted": 1,
+        "llm_calls": 9,
+        "tokens": 9167,
+        "retries": 0,
+        "json_repairs": 0,
+        "failures": 0,
+        "tool_calls": 8,
+        "latency_s": 20.414,
+        "errors": []
+      },
+      "agent_no_verifier": {
+        "answered": true,
+        "type_correct": false,
+        "correct": false,
+        "consequence_confusion": false
+      },
+      "baseline": {
+        "answered": true,
+        "type_correct": false,
+        "correct": false,
+        "consequence_confusion": false,
+        "predicted": "disk_full",
+        "citations_total": 1,
+        "citations_verified": 0,
+        "llm_calls": 1,
+        "tokens": 5635,
+        "latency_s": 7.849,
+        "error": null
+      }
+    },
+    {
+      "seed": 1012,
+      "fault_type": "deadlock_timeout",
+      "agent": {
+        "answered": false,
+        "type_correct": false,
+        "correct": false,
+        "consequence_confusion": false,
+        "predicted": null,
+        "citations_total": 3,
+        "citations_verified": 0,
+        "dropped": 3,
+        "demoted": 0,
+        "llm_calls": 11,
+        "tokens": 17150,
+        "retries": 0,
+        "json_repairs": 2,
+        "failures": 0,
+        "tool_calls": 8,
+        "latency_s": 32.105,
+        "errors": []
+      },
+      "agent_no_verifier": {
+        "answered": true,
+        "type_correct": true,
+        "correct": false,
+        "consequence_confusion": false
+      },
+      "baseline": {
+        "answered": true,
+        "type_correct": false,
+        "correct": false,
+        "consequence_confusion": false,
+        "predicted": "tls_expiry",
+        "citations_total": 5,
+        "citations_verified": 0,
+        "llm_calls": 1,
+        "tokens": 10905,
+        "latency_s": 15.429,
+        "error": null
+      }
+    },
+    {
+      "seed": 1013,
+      "fault_type": "disk_full",
+      "agent": {
+        "answered": false,
+        "type_correct": false,
+        "correct": false,
+        "consequence_confusion": false,
+        "predicted": null,
+        "citations_total": 7,
+        "citations_verified": 0,
+        "dropped": 3,
+        "demoted": 0,
+        "llm_calls": 9,
+        "tokens": 11525,
+        "retries": 0,
+        "json_repairs": 0,
+        "failures": 0,
+        "tool_calls": 7,
+        "latency_s": 23.741,
+        "errors": []
+      },
+      "agent_no_verifier": {
+        "answered": true,
+        "type_correct": true,
+        "correct": true,
+        "consequence_confusion": true
+      },
+      "baseline": {
+        "answered": true,
+        "type_correct": true,
+        "correct": false,
+        "consequence_confusion": false,
+        "predicted": "disk_full",
+        "citations_total": 5,
+        "citations_verified": 0,
+        "llm_calls": 1,
+        "tokens": 10249,
+        "latency_s": 17.003,
+        "error": null
+      }
+    },
+    {
+      "seed": 1014,
+      "fault_type": "dns_failure",
+      "agent": {
+        "answered": false,
+        "type_correct": false,
+        "correct": false,
+        "consequence_confusion": false,
+        "predicted": null,
+        "citations_total": 4,
+        "citations_verified": 0,
+        "dropped": 3,
+        "demoted": 0,
+        "llm_calls": 9,
+        "tokens": 10405,
+        "retries": 0,
+        "json_repairs": 0,
+        "failures": 0,
+        "tool_calls": 8,
+        "latency_s": 19.782,
+        "errors": []
+      },
+      "agent_no_verifier": {
+        "answered": true,
+        "type_correct": true,
+        "correct": false,
+        "consequence_confusion": false
+      },
+      "baseline": {
+        "answered": true,
+        "type_correct": false,
+        "correct": false,
+        "consequence_confusion": false,
+        "predicted": "disk_full",
+        "citations_total": 7,
+        "citations_verified": 0,
+        "llm_calls": 1,
+        "tokens": 10847,
+        "latency_s": 19.023,
+        "error": null
+      }
+    },
+    {
+      "seed": 1015,
+      "fault_type": "lidar_dropout",
+      "agent": {
+        "answered": false,
+        "type_correct": false,
+        "correct": false,
+        "consequence_confusion": false,
+        "predicted": null,
+        "citations_total": 0,
+        "citations_verified": 0,
+        "dropped": 0,
+        "demoted": 0,
+        "llm_calls": 11,
+        "tokens": 14907,
+        "retries": 0,
+        "json_repairs": 3,
+        "failures": 1,
+        "tool_calls": 8,
+        "latency_s": 27.7,
+        "errors": [
+          "no claims produced"
+        ]
+      },
+      "agent_no_verifier": {
+        "answered": false,
+        "type_correct": false,
+        "correct": false,
+        "consequence_confusion": false
+      },
+      "baseline": {
+        "answered": true,
+        "type_correct": false,
+        "correct": false,
+        "consequence_confusion": false,
+        "predicted": "motor_overcurrent",
+        "citations_total": 1,
+        "citations_verified": 1,
+        "llm_calls": 1,
+        "tokens": 5995,
+        "latency_s": 8.343,
+        "error": null
+      }
+    },
+    {
+      "seed": 1016,
+      "fault_type": "motor_overcurrent",
+      "agent": {
+        "answered": true,
+        "type_correct": true,
+        "correct": true,
+        "consequence_confusion": false,
+        "predicted": "motor_overcurrent",
+        "citations_total": 1,
+        "citations_verified": 1,
+        "dropped": 2,
+        "demoted": 0,
+        "llm_calls": 9,
+        "tokens": 11437,
+        "retries": 0,
+        "json_repairs": 0,
+        "failures": 0,
+        "tool_calls": 7,
+        "latency_s": 17.231,
+        "errors": []
+      },
+      "agent_no_verifier": {
+        "answered": true,
+        "type_correct": true,
+        "correct": true,
+        "consequence_confusion": false
+      },
+      "baseline": {
+        "answered": true,
+        "type_correct": true,
+        "correct": true,
+        "consequence_confusion": false,
+        "predicted": "motor_overcurrent",
+        "citations_total": 1,
+        "citations_verified": 1,
+        "llm_calls": 1,
+        "tokens": 10304,
+        "latency_s": 10.565,
+        "error": null
+      }
+    },
+    {
+      "seed": 1017,
+      "fault_type": "oom_kill",
+      "agent": {
+        "answered": true,
+        "type_correct": true,
+        "correct": true,
+        "consequence_confusion": false,
+        "predicted": "oom_kill",
+        "citations_total": 4,
+        "citations_verified": 4,
+        "dropped": 0,
+        "demoted": 0,
+        "llm_calls": 9,
+        "tokens": 11571,
+        "retries": 0,
+        "json_repairs": 0,
+        "failures": 0,
+        "tool_calls": 9,
+        "latency_s": 23.854,
+        "errors": []
+      },
+      "agent_no_verifier": {
+        "answered": true,
+        "type_correct": true,
+        "correct": false,
+        "consequence_confusion": false
+      },
+      "baseline": {
+        "answered": true,
+        "type_correct": true,
+        "correct": false,
+        "consequence_confusion": false,
+        "predicted": "oom_kill",
+        "citations_total": 10,
+        "citations_verified": 0,
+        "llm_calls": 1,
+        "tokens": 11284,
+        "latency_s": 18.979,
+        "error": null
+      }
+    },
+    {
+      "seed": 1018,
+      "fault_type": "thermal_throttle",
+      "agent": {
+        "answered": false,
+        "type_correct": false,
+        "correct": false,
+        "consequence_confusion": false,
+        "predicted": null,
+        "citations_total": 4,
+        "citations_verified": 0,
+        "dropped": 3,
+        "demoted": 0,
+        "llm_calls": 9,
+        "tokens": 10274,
+        "retries": 0,
+        "json_repairs": 0,
+        "failures": 0,
+        "tool_calls": 7,
+        "latency_s": 19.77,
+        "errors": []
+      },
+      "agent_no_verifier": {
+        "answered": true,
+        "type_correct": false,
+        "correct": false,
+        "consequence_confusion": true
+      },
+      "baseline": {
+        "answered": false,
+        "type_correct": false,
+        "correct": false,
+        "consequence_confusion": false,
+        "predicted": null,
+        "citations_total": 0,
+        "citations_verified": 0,
+        "llm_calls": 2,
+        "tokens": 23160,
+        "latency_s": 30.805,
+        "error": "invalid JSON after 2 attempts: $.claims[0].evidence[6]: missing 'quote'"
+      }
+    },
+    {
+      "seed": 1019,
+      "fault_type": "tls_expiry",
+      "agent": {
+        "answered": false,
+        "type_correct": false,
+        "correct": false,
+        "consequence_confusion": false,
+        "predicted": null,
+        "citations_total": 0,
+        "citations_verified": 0,
+        "dropped": 0,
+        "demoted": 0,
+        "llm_calls": 11,
+        "tokens": 14121,
+        "retries": 0,
+        "json_repairs": 3,
+        "failures": 1,
+        "tool_calls": 7,
+        "latency_s": 30.125,
+        "errors": [
+          "no claims produced"
+        ]
+      },
+      "agent_no_verifier": {
+        "answered": false,
+        "type_correct": false,
+        "correct": false,
+        "consequence_confusion": false
+      },
+      "baseline": {
+        "answered": true,
+        "type_correct": false,
+        "correct": false,
+        "consequence_confusion": true,
+        "predicted": "disk_full",
+        "citations_total": 3,
+        "citations_verified": 3,
+        "llm_calls": 1,
+        "tokens": 10187,
+        "latency_s": 13.982,
+        "error": null
+      }
+    }
+  ]
+}

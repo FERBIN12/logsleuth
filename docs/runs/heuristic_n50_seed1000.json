@@ -6,9 +6,9 @@
     "seed": 1000,
     "requested": 50,
     "max_steps": 8,
-    "timestamp_utc": "2026-12-01T06:13:24Z",
+    "timestamp_utc": "2026-12-01T06:43:07Z",
     "python": "3.12.3",
-    "wall_s": 0.6
+    "wall_s": 1.1
   },
   "summary": {
     "n_bundles": 50,
@@ -18,8 +18,8 @@
       "consequence_confusion_rate": 0.0,
       "answered_rate": 1.0,
       "citation_precision": 1.0,
-      "latency_mean_s": 0.005,
-      "latency_median_s": 0.005,
+      "latency_mean_s": 0.01,
+      "latency_median_s": 0.01,
       "llm_calls_mean": 0,
       "tokens_mean": 0,
       "retries_total": 0,
@@ -40,8 +40,8 @@
       "consequence_confusion_rate": 0.14,
       "answered_rate": 1.0,
       "citation_precision": 1.0,
-      "latency_mean_s": 0.004,
-      "latency_median_s": 0.004,
+      "latency_mean_s": 0.008,
+      "latency_median_s": 0.008,
       "llm_calls_mean": 0,
       "tokens_mean": 0
     }
@@ -66,7 +66,7 @@
         "json_repairs": 0,
         "failures": 0,
         "tool_calls": 7,
-        "latency_s": 0.004,
+        "latency_s": 0.007,
         "errors": []
       },
       "agent_no_verifier": {
@@ -85,7 +85,7 @@
         "citations_verified": 1,
         "llm_calls": 0,
         "tokens": 0,
-        "latency_s": 0.002,
+        "latency_s": 0.006,
         "error": null
       }
     },
@@ -108,7 +108,7 @@
         "json_repairs": 0,
         "failures": 0,
         "tool_calls": 8,
-        "latency_s": 0.006,
+        "latency_s": 0.012,
         "errors": []
       },
       "agent_no_verifier": {
@@ -127,7 +127,7 @@
         "citations_verified": 1,
         "llm_calls": 0,
         "tokens": 0,
-        "latency_s": 0.004,
+        "latency_s": 0.013,
         "error": null
       }
     },
@@ -150,7 +150,7 @@
         "json_repairs": 0,
         "failures": 0,
         "tool_calls": 8,
-        "latency_s": 0.005,
+        "latency_s": 0.015,
         "errors": []
       },
       "agent_no_verifier": {
@@ -169,7 +169,7 @@
         "citations_verified": 1,
         "llm_calls": 0,
         "tokens": 0,
-        "latency_s": 0.004,
+        "latency_s": 0.008,
         "error": null
       }
     },
@@ -192,7 +192,7 @@
         "json_repairs": 0,
         "failures": 0,
         "tool_calls": 7,
-        "latency_s": 0.003,
+        "latency_s": 0.005,
         "errors": []
       },
       "agent_no_verifier": {
@@ -211,7 +211,7 @@
         "citations_verified": 1,
         "llm_calls": 0,
         "tokens": 0,
-        "latency_s": 0.002,
+        "latency_s": 0.005,
         "error": null
       }
     },
@@ -234,7 +234,7 @@
         "json_repairs": 0,
         "failures": 0,
         "tool_calls": 8,
-        "latency_s": 0.005,
+        "latency_s": 0.01,
         "errors": []
       },
       "agent_no_verifier": {
@@ -253,7 +253,7 @@
         "citations_verified": 1,
         "llm_calls": 0,
         "tokens": 0,
-        "latency_s": 0.004,
+        "latency_s": 0.007,
         "error": null
       }
     },
@@ -276,7 +276,7 @@
         "json_repairs": 0,
         "failures": 0,
         "tool_calls": 8,
-        "latency_s": 0.005,
+        "latency_s": 0.01,
         "errors": []
       },
       "agent_no_verifier": {
@@ -295,7 +295,7 @@
         "citations_verified": 1,
         "llm_calls": 0,
         "tokens": 0,
-        "latency_s": 0.004,
+        "latency_s": 0.008,
         "error": null
       }
     },
@@ -318,7 +318,7 @@
         "json_repairs": 0,
         "failures": 0,
         "tool_calls": 8,
-        "latency_s": 0.005,
+        "latency_s": 0.01,
         "errors": []
       },
       "agent_no_verifier": {
@@ -337,7 +337,7 @@
         "citations_verified": 1,
         "llm_calls": 0,
         "tokens": 0,
-        "latency_s": 0.004,
+        "latency_s": 0.007,
         "error": null
       }
     },
@@ -360,7 +360,7 @@
         "json_repairs": 0,
         "failures": 0,
         "tool_calls": 7,
-        "latency_s": 0.003,
+        "latency_s": 0.005,
         "errors": []
       },
       "agent_no_verifier": {
@@ -379,7 +379,7 @@
         "citations_verified": 1,
         "llm_calls": 0,
         "tokens": 0,
-        "latency_s": 0.002,
+        "latency_s": 0.005,
         "error": null
       }
     },
@@ -402,7 +402,7 @@
         "json_repairs": 0,
         "failures": 0,
         "tool_calls": 8,
-        "latency_s": 0.005,
+        "latency_s": 0.011,
         "errors": []
       },
       "agent_no_verifier": {
@@ -421,7 +421,7 @@
         "citations_verified": 1,
         "llm_calls": 0,
         "tokens": 0,
-        "latency_s": 0.004,
+        "latency_s": 0.013,
         "error": null
       }
     },
@@ -444,7 +444,7 @@
         "json_repairs": 0,
         "failures": 0,
         "tool_calls": 7,
-        "latency_s": 0.002,
+        "latency_s": 0.004,
         "errors": []
       },
       "agent_no_verifier": {
@@ -463,7 +463,7 @@
         "citations_verified": 1,
         "llm_calls": 0,
         "tokens": 0,
-        "latency_s": 0.002,
+        "latency_s": 0.004,
         "error": null
       }
     },
@@ -486,7 +486,7 @@
         "json_repairs": 0,
         "failures": 0,
         "tool_calls": 7,
-        "latency_s": 0.003,
+        "latency_s": 0.009,
         "errors": []
       },
       "agent_no_verifier": {
@@ -505,7 +505,7 @@
         "citations_verified": 1,
         "llm_calls": 0,
         "tokens": 0,
-        "latency_s": 0.003,
+        "latency_s": 0.006,
         "error": null
       }
     },
@@ -528,7 +528,7 @@
         "json_repairs": 0,
         "failures": 0,
         "tool_calls": 7,
-        "latency_s": 0.002,
+        "latency_s": 0.005,
         "errors": []
       },
       "agent_no_verifier": {
@@ -547,7 +547,7 @@
         "citations_verified": 1,
         "llm_calls": 0,
         "tokens": 0,
-        "latency_s": 0.002,
+        "latency_s": 0.004,
         "error": null
       }
     },
@@ -570,7 +570,7 @@
         "json_repairs": 0,
         "failures": 0,
         "tool_calls": 8,
-        "latency_s": 0.006,
+        "latency_s": 0.015,
         "errors": []
       },
       "agent_no_verifier": {
@@ -589,7 +589,7 @@
         "citations_verified": 1,
         "llm_calls": 0,
         "tokens": 0,
-        "latency_s": 0.005,
+        "latency_s": 0.011,
         "error": null
       }
     },
@@ -612,7 +612,7 @@
         "json_repairs": 0,
         "failures": 0,
         "tool_calls": 8,
-        "latency_s": 0.005,
+        "latency_s": 0.01,
         "errors": []
       },
       "agent_no_verifier": {
@@ -631,7 +631,7 @@
         "citations_verified": 1,
         "llm_calls": 0,
         "tokens": 0,
-        "latency_s": 0.004,
+        "latency_s": 0.012,
         "error": null
       }
     },
@@ -654,7 +654,7 @@
         "json_repairs": 0,
         "failures": 0,
         "tool_calls": 8,
-        "latency_s": 0.005,
+        "latency_s": 0.011,
         "errors": []
       },
       "agent_no_verifier": {
@@ -673,7 +673,7 @@
         "citations_verified": 1,
         "llm_calls": 0,
         "tokens": 0,
-        "latency_s": 0.004,
+        "latency_s": 0.009,
         "error": null
       }
     },
@@ -696,7 +696,7 @@
         "json_repairs": 0,
         "failures": 0,
         "tool_calls": 7,
-        "latency_s": 0.003,
+        "latency_s": 0.007,
         "errors": []
       },
       "agent_no_verifier": {
@@ -715,7 +715,7 @@
         "citations_verified": 1,
         "llm_calls": 0,
         "tokens": 0,
-        "latency_s": 0.003,
+        "latency_s": 0.005,
         "error": null
       }
     },
@@ -738,7 +738,7 @@
         "json_repairs": 0,
         "failures": 0,
         "tool_calls": 8,
-        "latency_s": 0.006,
+        "latency_s": 0.012,
         "errors": []
       },
       "agent_no_verifier": {
@@ -757,7 +757,7 @@
         "citations_verified": 1,
         "llm_calls": 0,
         "tokens": 0,
-        "latency_s": 0.005,
+        "latency_s": 0.008,
         "error": null
       }
     },
@@ -780,7 +780,7 @@
         "json_repairs": 0,
         "failures": 0,
         "tool_calls": 8,
-        "latency_s": 0.006,
+        "latency_s": 0.012,
         "errors": []
       },
       "agent_no_verifier": {
@@ -799,7 +799,7 @@
         "citations_verified": 1,
         "llm_calls": 0,
         "tokens": 0,
-        "latency_s": 0.005,
+        "latency_s": 0.009,
         "error": null
       }
     },
@@ -822,7 +822,7 @@
         "json_repairs": 0,
         "failures": 0,
         "tool_calls": 8,
-        "latency_s": 0.006,
+        "latency_s": 0.011,
         "errors": []
       },
       "agent_no_verifier": {
@@ -841,7 +841,7 @@
         "citations_verified": 1,
         "llm_calls": 0,
         "tokens": 0,
-        "latency_s": 0.005,
+        "latency_s": 0.009,
         "error": null
       }
     },
@@ -864,7 +864,7 @@
         "json_repairs": 0,
         "failures": 0,
         "tool_calls": 8,
-        "latency_s": 0.005,
+        "latency_s": 0.009,
         "errors": []
       },
       "agent_no_verifier": {
@@ -883,7 +883,7 @@
         "citations_verified": 1,
         "llm_calls": 0,
         "tokens": 0,
-        "latency_s": 0.004,
+        "latency_s": 0.009,
         "error": null
       }
     },
@@ -906,7 +906,7 @@
         "json_repairs": 0,
         "failures": 0,
         "tool_calls": 8,
-        "latency_s": 0.006,
+        "latency_s": 0.012,
         "errors": []
       },
       "agent_no_verifier": {
@@ -925,7 +925,7 @@
         "citations_verified": 1,
         "llm_calls": 0,
         "tokens": 0,
-        "latency_s": 0.005,
+        "latency_s": 0.014,
         "error": null
       }
     },
@@ -948,7 +948,7 @@
         "json_repairs": 0,
         "failures": 0,
         "tool_calls": 8,
-        "latency_s": 0.006,
+        "latency_s": 0.012,
         "errors": []
       },
       "agent_no_verifier": {
@@ -967,7 +967,7 @@
         "citations_verified": 1,
         "llm_calls": 0,
         "tokens": 0,
-        "latency_s": 0.005,
+        "latency_s": 0.009,
         "error": null
       }
     },
@@ -990,7 +990,7 @@
         "json_repairs": 0,
         "failures": 0,
         "tool_calls": 8,
-        "latency_s": 0.006,
+        "latency_s": 0.012,
         "errors": []
       },
       "agent_no_verifier": {
@@ -1009,7 +1009,7 @@
         "citations_verified": 1,
         "llm_calls": 0,
         "tokens": 0,
-        "latency_s": 0.005,
+        "latency_s": 0.008,
         "error": null
       }
     },
@@ -1032,7 +1032,7 @@
         "json_repairs": 0,
         "failures": 0,
         "tool_calls": 8,
-        "latency_s": 0.006,
+        "latency_s": 0.013,
         "errors": []
       },
       "agent_no_verifier": {
@@ -1051,7 +1051,7 @@
         "citations_verified": 1,
         "llm_calls": 0,
         "tokens": 0,
-        "latency_s": 0.005,
+        "latency_s": 0.009,
         "error": null
       }
     },
@@ -1074,7 +1074,7 @@
         "json_repairs": 0,
         "failures": 0,
         "tool_calls": 7,
-        "latency_s": 0.003,
+        "latency_s": 0.004,
         "errors": []
       },
       "agent_no_verifier": {
@@ -1093,7 +1093,7 @@
         "citations_verified": 1,
         "llm_calls": 0,
         "tokens": 0,
-        "latency_s": 0.002,
+        "latency_s": 0.004,
         "error": null
       }
     },
@@ -1116,7 +1116,7 @@
         "json_repairs": 0,
         "failures": 0,
         "tool_calls": 8,
-        "latency_s": 0.006,
+        "latency_s": 0.012,
         "errors": []
       },
       "agent_no_verifier": {
@@ -1135,7 +1135,7 @@
         "citations_verified": 1,
         "llm_calls": 0,
         "tokens": 0,
-        "latency_s": 0.005,
+        "latency_s": 0.009,
         "error": null
       }
     },
@@ -1158,7 +1158,7 @@
         "json_repairs": 0,
         "failures": 0,
         "tool_calls": 8,
-        "latency_s": 0.005,
+        "latency_s": 0.011,
         "errors": []
       },
       "agent_no_verifier": {
@@ -1177,7 +1177,7 @@
         "citations_verified": 1,
         "llm_calls": 0,
         "tokens": 0,
-        "latency_s": 0.004,
+        "latency_s": 0.008,
         "error": null
       }
     },
@@ -1200,7 +1200,7 @@
         "json_repairs": 0,
         "failures": 0,
         "tool_calls": 8,
-        "latency_s": 0.006,
+        "latency_s": 0.01,
         "errors": []
       },
       "agent_no_verifier": {
@@ -1219,7 +1219,7 @@
         "citations_verified": 1,
         "llm_calls": 0,
         "tokens": 0,
-        "latency_s": 0.005,
+        "latency_s": 0.008,
         "error": null
       }
     },
@@ -1242,7 +1242,7 @@
         "json_repairs": 0,
         "failures": 0,
         "tool_calls": 8,
-        "latency_s": 0.005,
+        "latency_s": 0.011,
         "errors": []
       },
       "agent_no_verifier": {
@@ -1261,7 +1261,7 @@
         "citations_verified": 1,
         "llm_calls": 0,
         "tokens": 0,
-        "latency_s": 0.004,
+        "latency_s": 0.007,
         "error": null
       }
     },
@@ -1284,7 +1284,7 @@
         "json_repairs": 0,
         "failures": 0,
         "tool_calls": 8,
-        "latency_s": 0.006,
+        "latency_s": 0.011,
         "errors": []
       },
       "agent_no_verifier": {
@@ -1303,7 +1303,7 @@
         "citations_verified": 1,
         "llm_calls": 0,
         "tokens": 0,
-        "latency_s": 0.005,
+        "latency_s": 0.008,
         "error": null
       }
     },
@@ -1326,7 +1326,7 @@
         "json_repairs": 0,
         "failures": 0,
         "tool_calls": 8,
-        "latency_s": 0.005,
+        "latency_s": 0.01,
         "errors": []
       },
       "agent_no_verifier": {
@@ -1345,7 +1345,7 @@
         "citations_verified": 1,
         "llm_calls": 0,
         "tokens": 0,
-        "latency_s": 0.004,
+        "latency_s": 0.009,
         "error": null
       }
     },
@@ -1368,7 +1368,7 @@
         "json_repairs": 0,
         "failures": 0,
         "tool_calls": 7,
-        "latency_s": 0.003,
+        "latency_s": 0.006,
         "errors": []
       },
       "agent_no_verifier": {
@@ -1387,7 +1387,7 @@
         "citations_verified": 1,
         "llm_calls": 0,
         "tokens": 0,
-        "latency_s": 0.003,
+        "latency_s": 0.005,
         "error": null
       }
     },
@@ -1410,7 +1410,7 @@
         "json_repairs": 0,
         "failures": 0,
         "tool_calls": 8,
-        "latency_s": 0.005,
+        "latency_s": 0.009,
         "errors": []
       },
       "agent_no_verifier": {
@@ -1429,7 +1429,7 @@
         "citations_verified": 1,
         "llm_calls": 0,
         "tokens": 0,
-        "latency_s": 0.004,
+        "latency_s": 0.008,
         "error": null
       }
     },
@@ -1452,7 +1452,7 @@
         "json_repairs": 0,
         "failures": 0,
         "tool_calls": 8,
-        "latency_s": 0.005,
+        "latency_s": 0.01,
         "errors": []
       },
       "agent_no_verifier": {
@@ -1471,7 +1471,7 @@
         "citations_verified": 1,
         "llm_calls": 0,
         "tokens": 0,
-        "latency_s": 0.004,
+        "latency_s": 0.008,
         "error": null
       }
     },
@@ -1494,7 +1494,7 @@
         "json_repairs": 0,
         "failures": 0,
         "tool_calls": 8,
-        "latency_s": 0.006,
+        "latency_s": 0.012,
         "errors": []
       },
       "agent_no_verifier": {
@@ -1513,7 +1513,7 @@
         "citations_verified": 1,
         "llm_calls": 0,
         "tokens": 0,
-        "latency_s": 0.004,
+        "latency_s": 0.008,
         "error": null
       }
     },
@@ -1536,7 +1536,7 @@
         "json_repairs": 0,
         "failures": 0,
         "tool_calls": 8,
-        "latency_s": 0.006,
+        "latency_s": 0.012,
         "errors": []
       },
       "agent_no_verifier": {
@@ -1555,7 +1555,7 @@
         "citations_verified": 1,
         "llm_calls": 0,
         "tokens": 0,
-        "latency_s": 0.005,
+        "latency_s": 0.008,
         "error": null
       }
     },
@@ -1578,7 +1578,7 @@
         "json_repairs": 0,
         "failures": 0,
         "tool_calls": 7,
-        "latency_s": 0.003,
+        "latency_s": 0.008,
         "errors": []
       },
       "agent_no_verifier": {
@@ -1597,7 +1597,7 @@
         "citations_verified": 1,
         "llm_calls": 0,
         "tokens": 0,
-        "latency_s": 0.003,
+        "latency_s": 0.008,
         "error": null
       }
     },
@@ -1620,7 +1620,7 @@
         "json_repairs": 0,
         "failures": 0,
         "tool_calls": 8,
-        "latency_s": 0.006,
+        "latency_s": 0.014,
         "errors": []
       },
       "agent_no_verifier": {
@@ -1639,7 +1639,7 @@
         "citations_verified": 1,
         "llm_calls": 0,
         "tokens": 0,
-        "latency_s": 0.005,
+        "latency_s": 0.011,
         "error": null
       }
     },
@@ -1662,7 +1662,7 @@
         "json_repairs": 0,
         "failures": 0,
         "tool_calls": 8,
-        "latency_s": 0.006,
+        "latency_s": 0.01,
         "errors": []
       },
       "agent_no_verifier": {
@@ -1681,7 +1681,7 @@
         "citations_verified": 1,
         "llm_calls": 0,
         "tokens": 0,
-        "latency_s": 0.005,
+        "latency_s": 0.008,
         "error": null
       }
     },
@@ -1704,7 +1704,7 @@
         "json_repairs": 0,
         "failures": 0,
         "tool_calls": 8,
-        "latency_s": 0.005,
+        "latency_s": 0.01,
         "errors": []
       },
       "agent_no_verifier": {
@@ -1723,7 +1723,7 @@
         "citations_verified": 1,
         "llm_calls": 0,
         "tokens": 0,
-        "latency_s": 0.004,
+        "latency_s": 0.009,
         "error": null
       }
     },
@@ -1746,7 +1746,7 @@
         "json_repairs": 0,
         "failures": 0,
         "tool_calls": 8,
-        "latency_s": 0.006,
+        "latency_s": 0.011,
         "errors": []
       },
       "agent_no_verifier": {
@@ -1765,7 +1765,7 @@
         "citations_verified": 1,
         "llm_calls": 0,
         "tokens": 0,
-        "latency_s": 0.005,
+        "latency_s": 0.008,
         "error": null
       }
     },
@@ -1788,7 +1788,7 @@
         "json_repairs": 0,
         "failures": 0,
         "tool_calls": 8,
-        "latency_s": 0.006,
+        "latency_s": 0.014,
         "errors": []
       },
       "agent_no_verifier": {
@@ -1807,7 +1807,7 @@
         "citations_verified": 1,
         "llm_calls": 0,
         "tokens": 0,
-        "latency_s": 0.005,
+        "latency_s": 0.009,
         "error": null
       }
     },
@@ -1830,7 +1830,7 @@
         "json_repairs": 0,
         "failures": 0,
         "tool_calls": 8,
-        "latency_s": 0.006,
+        "latency_s": 0.012,
         "errors": []
       },
       "agent_no_verifier": {
@@ -1849,7 +1849,7 @@
         "citations_verified": 1,
         "llm_calls": 0,
         "tokens": 0,
-        "latency_s": 0.005,
+        "latency_s": 0.009,
         "error": null
       }
     },
@@ -1872,7 +1872,7 @@
         "json_repairs": 0,
         "failures": 0,
         "tool_calls": 8,
-        "latency_s": 0.005,
+        "latency_s": 0.011,
         "errors": []
       },
       "agent_no_verifier": {
@@ -1891,7 +1891,7 @@
         "citations_verified": 1,
         "llm_calls": 0,
         "tokens": 0,
-        "latency_s": 0.004,
+        "latency_s": 0.008,
         "error": null
       }
     },
@@ -1914,7 +1914,7 @@
         "json_repairs": 0,
         "failures": 0,
         "tool_calls": 8,
-        "latency_s": 0.005,
+        "latency_s": 0.01,
         "errors": []
       },
       "agent_no_verifier": {
@@ -1933,7 +1933,7 @@
         "citations_verified": 1,
         "llm_calls": 0,
         "tokens": 0,
-        "latency_s": 0.004,
+        "latency_s": 0.008,
         "error": null
       }
     },
@@ -1956,7 +1956,7 @@
         "json_repairs": 0,
         "failures": 0,
         "tool_calls": 7,
-        "latency_s": 0.003,
+        "latency_s": 0.005,
         "errors": []
       },
       "agent_no_verifier": {
@@ -1975,7 +1975,7 @@
         "citations_verified": 1,
         "llm_calls": 0,
         "tokens": 0,
-        "latency_s": 0.002,
+        "latency_s": 0.005,
         "error": null
       }
     },
@@ -1998,7 +1998,7 @@
         "json_repairs": 0,
         "failures": 0,
         "tool_calls": 8,
-        "latency_s": 0.006,
+        "latency_s": 0.012,
         "errors": []
       },
       "agent_no_verifier": {
@@ -2017,7 +2017,7 @@
         "citations_verified": 1,
         "llm_calls": 0,
         "tokens": 0,
-        "latency_s": 0.005,
+        "latency_s": 0.009,
         "error": null
       }
     },
@@ -2040,7 +2040,7 @@
         "json_repairs": 0,
         "failures": 0,
         "tool_calls": 7,
-        "latency_s": 0.002,
+        "latency_s": 0.006,
         "errors": []
       },
       "agent_no_verifier": {
@@ -2059,7 +2059,7 @@
         "citations_verified": 1,
         "llm_calls": 0,
         "tokens": 0,
-        "latency_s": 0.002,
+        "latency_s": 0.004,
         "error": null
       }
     },
@@ -2082,7 +2082,7 @@
         "json_repairs": 0,
         "failures": 0,
         "tool_calls": 7,
-        "latency_s": 0.003,
+        "latency_s": 0.005,
         "errors": []
       },
       "agent_no_verifier": {
@@ -2101,7 +2101,7 @@
         "citations_verified": 1,
         "llm_calls": 0,
         "tokens": 0,
-        "latency_s": 0.002,
+        "latency_s": 0.006,
         "error": null
       }
     },
@@ -2124,7 +2124,7 @@
         "json_repairs": 0,
         "failures": 0,
         "tool_calls": 8,
-        "latency_s": 0.005,
+        "latency_s": 0.012,
         "errors": []
       },
       "agent_no_verifier": {
@@ -2143,7 +2143,7 @@
         "citations_verified": 1,
         "llm_calls": 0,
         "tokens": 0,
-        "latency_s": 0.004,
+        "latency_s": 0.008,
         "error": null
       }
     }

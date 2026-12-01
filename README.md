@@ -68,10 +68,20 @@ Metrics:
 
 The ablation row ranks the same claims with the Verifier switched off. The baseline row is a single prompt with the whole bundle, no tools, and no verifier selection. For the heuristic provider, the baseline is a naive signature vote.
 
-EVAL_TABLE_PLACEHOLDER
+| run | system | top-1 acc | fault-type acc | citation precision | consequence confusion | latency mean (s) | LLM calls / bundle |
+|---|---|---|---|---|---|---|---|
+| [heuristic rules-v1, n=50, seed 1000](docs/runs/heuristic_n50_seed1000.md) | LogSleuth agent (tools + verifier) | 1.0 | 1.0 | 1.0 | 0.0 | 0.01 | 0 |
+| [heuristic rules-v1, n=50, seed 1000](docs/runs/heuristic_n50_seed1000.md) | same claims, verifier off | 0.98 | 0.98 | - | 0.02 | - | - |
+| [heuristic rules-v1, n=50, seed 1000](docs/runs/heuristic_n50_seed1000.md) | naive signature vote | 0.72 | 0.86 | 1.0 | 0.14 | 0.008 | 0 |
+| [ollama qwen2.5:3b, n=20, seed 1000](docs/runs/ollama_qwen2.5-3b_n20_seed1000.md) | LogSleuth agent (tools + verifier) | 0.4 | 0.45 | 0.667 | 0.05 | 22.806 | 9.45 |
+| [ollama qwen2.5:3b, n=20, seed 1000](docs/runs/ollama_qwen2.5-3b_n20_seed1000.md) | same claims, verifier off | 0.25 | 0.65 | - | 0.1 | - | - |
+| [ollama qwen2.5:3b, n=20, seed 1000](docs/runs/ollama_qwen2.5-3b_n20_seed1000.md) | single-prompt baseline | 0.15 | 0.4 | 0.138 | 0.05 | 14.609 | 1.1 |
+
+qwen2.5:3b agent robustness counters (same run): JSON repairs=12, provider failures=3, claims demoted to consequence=6, claims dropped=22. Ollama runs used temperature 0, seed 7, num_ctx 8192 (12288 for the baseline) and num_predict 600 (output cap, added after the baseline got stuck in repetition loops).
 
 Honest caveats:
 - The HeuristicProvider's rules were written against this generator's fault taxonomy, so its score is an upper bound on synthetic data, not a claim about real-world logs. It shows that the tool + Verifier pipeline works end to end, and the ablation shows what the order check adds.
+- With a small local model (qwen2.5:3b), the agent beats the single-prompt baseline on top-1 (0.4 vs 0.15) and on citation precision (0.667 vs 0.138), but it is far below the rule-based provider. Turning the verifier off gives a higher fault-type accuracy (0.65 vs 0.45) but a lower top-1 (0.25). The verifier throws out right-type claims whose citations do not check out, and it does not swap in a guess. That trade is on purpose.
 - The bundles are synthetic. Real incident logs are messier.
 
 ## Credits
