@@ -1,0 +1,42 @@
+[INFO] [1796752815.997910] [planner_server]: Computed path with 454 poses
+[INFO] [1796752825.640131] [planner_server]: Computed path with 89 poses
+[INFO] [1796752832.366186] [planner_server]: Computed path with 337 poses
+[INFO] [1796752847.983533] [bt_navigator]: Goal succeeded
+[INFO] [1796752866.041612] [controller_server]: Passing new path to controller.
+[INFO] [1796752896.493356] [bt_navigator]: Goal succeeded
+[INFO] [1796752915.173065] [amcl]: pose estimate updated
+[INFO] [1796752917.179722] [lidar_driver]: scan rate 10.0 Hz
+[INFO] [1796752923.592508] [planner_server]: Computed path with 278 poses
+[INFO] [1796752926.239322] [bt_navigator]: Goal succeeded
+[WARN] [1796752928.983126] [planner_server]: Planner took 1.6 s, longer than expected
+[INFO] [1796752930.732036] [amcl]: pose estimate updated
+[INFO] [1796752937.954795] [bt_navigator]: Begin navigating from current location to (0.25, 0.08)
+[INFO] [1796752942.302563] [amcl]: pose estimate updated
+[INFO] [1796752961.674479] [amcl]: pose estimate updated
+[INFO] [1796752990.713869] [planner_server]: Computed path with 18 poses
+[INFO] [1796753000.509221] [lidar_driver]: scan rate 10.0 Hz
+[INFO] [1796753015.541842] [lidar_driver]: scan rate 10.0 Hz
+[INFO] [1796753039.476773] [planner_server]: Computed path with 424 poses
+[INFO] [1796753039.599817] [controller_server]: Passing new path to controller.
+[INFO] [1796753041.085539] [lidar_driver]: scan rate 10.0 Hz
+[INFO] [1796753079.869037] [planner_server]: Computed path with 446 poses
+[INFO] [1796753093.411271] [bt_navigator]: Goal succeeded
+[INFO] [1796753111.215814] [lidar_driver]: scan rate 10.0 Hz
+[WARN] [1796753113.225374] [motor_driver]: right_wheel current spike 13 A (limit 30 A)
+[INFO] [1796753158.890322] [bt_navigator]: Begin navigating from current location to (7.09, -3.92)
+[INFO] [1796753161.863974] [planner_server]: Computed path with 230 poses
+[ERROR] [1796753170.249567] [rmw_fastrtps]: participant lost: discovery timeout for remote participant f2.21.06.f0.84.77
+[INFO] [1796753170.580024] [lidar_driver]: scan rate 10.0 Hz
+[INFO] [1796753173.470976] [amcl]: pose estimate updated
+[INFO] [1796753177.462380] [amcl]: pose estimate updated
+[WARN] [1796753189.610903] [teleop_mux]: no messages on /cmd_vel for 1.5 s
+[WARN] [1796753197.328448] [collision_monitor]: no scan received on /scan for 2.0 s
+[WARN] [1796753201.453834] [collision_monitor]: no scan received on /scan for 2.0 s
+[WARN] [1796753228.880958] [teleop_mux]: no messages on /cmd_vel for 1.5 s
+[INFO] [1796753254.109655] [bt_navigator]: Goal succeeded
+[INFO] [1796753273.184715] [amcl]: pose estimate updated
+[INFO] [1796753282.153215] [amcl]: pose estimate updated
+[INFO] [1796753322.306456] [amcl]: pose estimate updated
+[INFO] [1796753339.646770] [planner_server]: Computed path with 370 poses
+[INFO] [1796753367.923674] [bt_navigator]: Goal succeeded
+[INFO] [1796753388.772505] [amcl]: pose estimate updated

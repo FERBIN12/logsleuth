@@ -1,0 +1,45 @@
+2026-12-08T18:00:15.310Z INFO [api] GET /v1/status 200 638ms
+2026-12-08T18:00:17.630Z INFO [api] GET /v1/status 200 508ms
+2026-12-08T18:00:55.585Z INFO [api] GET /v1/status 200 418ms
+2026-12-08T18:00:57.516Z INFO [fleet_client] heartbeat ok seq=385
+2026-12-08T18:01:04.046Z INFO [fleet_client] heartbeat ok seq=385
+2026-12-08T18:01:12.870Z INFO [scheduler] job map_sync finished in 869 ms
+2026-12-08T18:02:01.246Z INFO [fleet_client] heartbeat ok seq=130
+2026-12-08T18:02:21.582Z INFO [fleet_client] heartbeat ok seq=201
+2026-12-08T18:02:40.414Z INFO [fleet_client] heartbeat ok seq=103
+2026-12-08T18:02:42.292Z INFO [fleet_client] heartbeat ok seq=53
+2026-12-08T18:02:49.951Z INFO [mqtt_bridge] published telemetry batch size=338
+2026-12-08T18:03:04.336Z INFO [fleet_client] heartbeat ok seq=139
+2026-12-08T18:03:07.465Z INFO [uploader] uploaded 92 records
+2026-12-08T18:03:13.225Z INFO [fleet_client] heartbeat ok seq=398
+2026-12-08T18:03:31.294Z INFO [mqtt_bridge] published telemetry batch size=369
+2026-12-08T18:03:40.482Z INFO [scheduler] job map_sync finished in 689 ms
+2026-12-08T18:03:40.905Z WARN [mqtt_bridge] certificate expires in 27 days
+2026-12-08T18:03:42.467Z INFO [fleet_client] heartbeat ok seq=473
+2026-12-08T18:03:54.551Z INFO [uploader] uploaded 280 records
+2026-12-08T18:03:55.288Z WARN [config] parameter 'use_sim_time' is deprecated, use 'sim_time.enabled'
+2026-12-08T18:04:23.051Z INFO [api] GET /v1/status 200 376ms
+2026-12-08T18:04:28.939Z INFO [uploader] uploaded 416 records
+2026-12-08T18:04:40.831Z INFO [fleet_client] heartbeat ok seq=429
+2026-12-08T18:04:47.219Z INFO [api] GET /v1/status 200 832ms
+2026-12-08T18:05:45.514Z INFO [mqtt_bridge] published telemetry batch size=202
+2026-12-08T18:05:47.445Z INFO [scheduler] job map_sync finished in 157 ms
+2026-12-08T18:06:04.736Z INFO [mqtt_bridge] published telemetry batch size=442
+2026-12-08T18:06:26.986Z INFO [scheduler] job map_sync finished in 550 ms
+2026-12-08T18:06:33.112Z ERROR [fleet_client] heartbeat to fleet manager failed (connection error)
+2026-12-08T18:06:42.831Z INFO [scheduler] job map_sync finished in 729 ms
+2026-12-08T18:06:44.313Z INFO [mqtt_bridge] published telemetry batch size=266
+2026-12-08T18:06:51.978Z INFO [mqtt_bridge] published telemetry batch size=155
+2026-12-08T18:06:58.904Z INFO [fleet_client] heartbeat ok seq=292
+2026-12-08T18:07:20.241Z INFO [api] GET /v1/status 200 225ms
+2026-12-08T18:07:32.513Z INFO [api] GET /v1/status 200 699ms
+2026-12-08T18:07:34.393Z INFO [scheduler] job map_sync finished in 812 ms
+2026-12-08T18:07:42.273Z INFO [api] GET /v1/status 200 623ms
+2026-12-08T18:07:49.291Z INFO [fleet_client] heartbeat ok seq=110
+2026-12-08T18:07:49.869Z INFO [uploader] uploaded 453 records
+2026-12-08T18:08:11.667Z INFO [fleet_client] heartbeat ok seq=176
+2026-12-08T18:08:16.835Z INFO [fleet_client] heartbeat ok seq=125
+2026-12-08T18:08:32.328Z INFO [fleet_client] heartbeat ok seq=125
+2026-12-08T18:08:59.855Z INFO [api] GET /v1/status 200 166ms
+2026-12-08T18:09:29.593Z INFO [uploader] uploaded 198 records
+2026-12-08T18:09:43.833Z INFO [fleet_client] heartbeat ok seq=213

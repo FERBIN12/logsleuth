@@ -1,0 +1,42 @@
+2026-12-20T08:00:29.335Z INFO [uploader] uploaded 433 records
+2026-12-20T08:00:56.892Z INFO [scheduler] job map_sync finished in 467 ms
+2026-12-20T08:01:04.751Z INFO [uploader] uploaded 291 records
+2026-12-20T08:01:25.610Z INFO [scheduler] job map_sync finished in 682 ms
+2026-12-20T08:01:38.405Z WARN [mqtt_bridge] certificate expires in 25 days
+2026-12-20T08:01:56.016Z INFO [uploader] uploaded 20 records
+2026-12-20T08:01:57.359Z INFO [api] GET /v1/status 200 759ms
+2026-12-20T08:02:02.619Z INFO [mqtt_bridge] published telemetry batch size=369
+2026-12-20T08:02:55.861Z INFO [fleet_client] heartbeat ok seq=402
+2026-12-20T08:03:08.741Z INFO [api] GET /v1/status 200 621ms
+2026-12-20T08:03:26.116Z WARN [storage] disk usage on /data at 73%
+2026-12-20T08:03:49.647Z INFO [mqtt_bridge] published telemetry batch size=246
+2026-12-20T08:03:55.119Z INFO [uploader] uploaded 438 records
+2026-12-20T08:04:11.461Z INFO [fleet_client] heartbeat ok seq=418
+2026-12-20T08:04:15.336Z INFO [fleet_client] heartbeat ok seq=279
+2026-12-20T08:04:17.520Z INFO [uploader] uploaded 117 records
+2026-12-20T08:04:38.602Z INFO [api] GET /v1/status 200 882ms
+2026-12-20T08:04:55.052Z INFO [scheduler] job map_sync finished in 608 ms
+2026-12-20T08:04:55.358Z INFO [scheduler] job map_sync finished in 780 ms
+2026-12-20T08:05:10.883Z INFO [scheduler] job map_sync finished in 323 ms
+2026-12-20T08:05:24.016Z WARN [storage] low disk space on /data: 99% used, 33 MB left
+2026-12-20T08:05:29.524Z ERROR [recorder] cannot write /data/bags/run_232.mcap: No space left on device (ENOSPC)
+2026-12-20T08:05:31.936Z INFO [scheduler] job map_sync finished in 823 ms
+2026-12-20T08:05:42.661Z INFO [api] GET /v1/status 200 528ms
+2026-12-20T08:05:45.385Z INFO [mqtt_bridge] published telemetry batch size=364
+2026-12-20T08:05:57.485Z INFO [fleet_client] heartbeat ok seq=135
+2026-12-20T08:06:12.526Z INFO [mqtt_bridge] published telemetry batch size=136
+2026-12-20T08:06:13.443Z INFO [api] GET /v1/status 200 230ms
+2026-12-20T08:06:29.316Z WARN [db] sqlite: database or disk is full, retrying commit
+2026-12-20T08:06:31.175Z WARN [db] sqlite: database or disk is full, retrying commit
+2026-12-20T08:06:33.008Z INFO [api] GET /v1/status 200 803ms
+2026-12-20T08:06:38.160Z INFO [api] GET /v1/status 200 859ms
+2026-12-20T08:06:39.333Z INFO [mqtt_bridge] published telemetry batch size=217
+2026-12-20T08:06:54.855Z INFO [scheduler] job map_sync finished in 867 ms
+2026-12-20T08:06:58.377Z INFO [fleet_client] heartbeat ok seq=79
+2026-12-20T08:07:36.239Z INFO [api] GET /v1/status 200 666ms
+2026-12-20T08:08:21.767Z INFO [scheduler] job map_sync finished in 563 ms
+2026-12-20T08:08:39.840Z INFO [uploader] uploaded 354 records
+2026-12-20T08:09:21.151Z INFO [fleet_client] heartbeat ok seq=402
+2026-12-20T08:09:45.061Z INFO [mqtt_bridge] published telemetry batch size=415
+2026-12-20T08:09:51.881Z INFO [api] GET /v1/status 200 175ms
+2026-12-20T08:09:56.431Z INFO [fleet_client] heartbeat ok seq=363

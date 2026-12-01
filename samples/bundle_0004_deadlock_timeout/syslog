@@ -1,0 +1,36 @@
+Dec  8 09:00:15 robot01 sshd[2979]: Accepted publickey for robot from 10.0.0.19 port 52787
+Dec  8 09:00:22 robot01 sshd[2979]: Accepted publickey for robot from 10.0.0.217 port 44532
+Dec  8 09:00:24 robot01 systemd-timesyncd[4963]: Synchronized to time server 10.0.0.1:123.
+Dec  8 09:00:53 robot01 NetworkManager[2327]: <info> device (wlan0): supplicant interface state: completed
+Dec  8 09:01:08 robot01 CRON[5792]: (root) CMD (run-parts /etc/cron.hourly)
+Dec  8 09:01:52 robot01 sshd[2979]: Accepted publickey for robot from 10.0.0.20 port 38335
+Dec  8 09:01:57 robot01 kernel: usb 1-1: new high-speed USB device number 213 using xhci_hcd
+Dec  8 09:02:11 robot01 sshd[2979]: Accepted publickey for robot from 10.0.0.3 port 36920
+Dec  8 09:02:54 robot01 CRON[5792]: (root) CMD (run-parts /etc/cron.hourly)
+Dec  8 09:03:05 robot01 CRON[5792]: (root) CMD (run-parts /etc/cron.hourly)
+Dec  8 09:03:48 robot01 NetworkManager[2327]: <info> device (wlan0): supplicant interface state: completed
+Dec  8 09:03:52 robot01 sshd[2979]: Accepted publickey for robot from 10.0.0.222 port 36911
+Dec  8 09:04:01 robot01 systemd-timesyncd[4963]: Synchronized to time server 10.0.0.1:123.
+Dec  8 09:04:18 robot01 NetworkManager[2327]: <info> device (wlan0): supplicant interface state: completed
+Dec  8 09:04:21 robot01 NetworkManager[2327]: <info> device (wlan0): supplicant interface state: completed
+Dec  8 09:04:37 robot01 systemd[7146]: Started Session 145 of user robot.
+Dec  8 09:06:25 robot01 systemd[7146]: robot-api.service: Watchdog timeout (limit 30s)!
+Dec  8 09:06:34 robot01 NetworkManager[2327]: <info> device (wlan0): supplicant interface state: completed
+Dec  8 09:06:42 robot01 CRON[5792]: (root) CMD (run-parts /etc/cron.hourly)
+Dec  8 09:06:45 robot01 kernel: usb 1-1: new high-speed USB device number 169 using xhci_hcd
+Dec  8 09:06:48 robot01 systemd-timesyncd[4963]: Synchronized to time server 10.0.0.1:123.
+Dec  8 09:06:59 robot01 systemd[7146]: robot-api.service: Watchdog timeout (limit 30s)!
+Dec  8 09:07:02 robot01 systemd[7146]: robot-api.service: Watchdog timeout (limit 30s)!
+Dec  8 09:07:02 robot01 systemd-timesyncd[4963]: Synchronized to time server 10.0.0.1:123.
+Dec  8 09:07:04 robot01 systemd[7146]: Started Session 144 of user robot.
+Dec  8 09:07:44 robot01 NetworkManager[2327]: <info> device (wlan0): supplicant interface state: completed
+Dec  8 09:07:44 robot01 systemd-timesyncd[4963]: Synchronized to time server 10.0.0.1:123.
+Dec  8 09:07:50 robot01 NetworkManager[2327]: <info> device (wlan0): supplicant interface state: completed
+Dec  8 09:08:00 robot01 kernel: usb 1-1: new high-speed USB device number 412 using xhci_hcd
+Dec  8 09:08:05 robot01 sshd[2979]: Accepted publickey for robot from 10.0.0.402 port 42487
+Dec  8 09:08:22 robot01 NetworkManager[2327]: <info> device (wlan0): supplicant interface state: completed
+Dec  8 09:08:26 robot01 systemd[7146]: Started Session 174 of user robot.
+Dec  8 09:08:33 robot01 kernel: usb 1-1: new high-speed USB device number 447 using xhci_hcd
+Dec  8 09:08:41 robot01 sshd[2979]: Accepted publickey for robot from 10.0.0.74 port 40650
+Dec  8 09:09:25 robot01 CRON[5792]: (root) CMD (run-parts /etc/cron.hourly)
+Dec  8 09:09:37 robot01 NetworkManager[2327]: <info> device (wlan0): supplicant interface state: completed

@@ -1,0 +1,50 @@
+[INFO] [1797753621.810354] [lidar_driver]: scan rate 10.0 Hz
+[INFO] [1797753626.968995] [controller_server]: Passing new path to controller.
+[INFO] [1797753645.222701] [lidar_driver]: scan rate 10.0 Hz
+[INFO] [1797753650.615850] [controller_server]: Passing new path to controller.
+[INFO] [1797753669.646664] [bt_navigator]: Goal succeeded
+[INFO] [1797753670.921685] [planner_server]: Computed path with 164 poses
+[INFO] [1797753681.855242] [planner_server]: Computed path with 427 poses
+[WARN] [1797753700.399578] [bms]: battery at 41%, consider docking
+[INFO] [1797753701.617653] [amcl]: pose estimate updated
+[INFO] [1797753711.805045] [bt_navigator]: Begin navigating from current location to (6.23, -0.3)
+[INFO] [1797753714.961151] [bt_navigator]: Begin navigating from current location to (-2.01, -1.83)
+[INFO] [1797753719.912364] [bt_navigator]: Goal succeeded
+[INFO] [1797753743.151057] [planner_server]: Computed path with 450 poses
+[INFO] [1797753743.969400] [bt_navigator]: Goal succeeded
+[INFO] [1797753812.578958] [planner_server]: Computed path with 122 poses
+[INFO] [1797753814.946066] [amcl]: pose estimate updated
+[INFO] [1797753838.391348] [planner_server]: Computed path with 32 poses
+[INFO] [1797753840.642459] [lidar_driver]: scan rate 10.0 Hz
+[WARN] [1797753848.435219] [amcl]: Covariance high, consider re-localizing
+[INFO] [1797753856.192609] [bt_navigator]: Begin navigating from current location to (6.75, -2.83)
+[INFO] [1797753856.557187] [bt_navigator]: Goal succeeded
+[INFO] [1797753865.309561] [bt_navigator]: Begin navigating from current location to (4.5, -7.7)
+[INFO] [1797753869.425173] [bt_navigator]: Goal succeeded
+[INFO] [1797753873.994967] [bt_navigator]: Goal succeeded
+[INFO] [1797753889.196575] [controller_server]: Passing new path to controller.
+[INFO] [1797753894.067805] [controller_server]: Passing new path to controller.
+[INFO] [1797753918.187374] [amcl]: pose estimate updated
+[INFO] [1797753925.260507] [bt_navigator]: Begin navigating from current location to (7.11, -1.13)
+[INFO] [1797753931.237843] [controller_server]: Passing new path to controller.
+[INFO] [1797753934.335011] [bt_navigator]: Goal succeeded
+[INFO] [1797753937.459519] [amcl]: pose estimate updated
+[ERROR] [1797753942.343072] [rosbag2_recorder]: failed to write message on /scan, dropping
+[INFO] [1797753942.853223] [planner_server]: Computed path with 194 poses
+[ERROR] [1797753958.323736] [rosbag2_recorder]: failed to write message on /scan, dropping
+[WARN] [1797753960.099239] [controller_server]: Control loop missed its desired rate of 20.0Hz
+[INFO] [1797753987.524175] [bt_navigator]: Begin navigating from current location to (-7.9, -7.03)
+[WARN] [1797753990.071615] [controller_server]: Control loop missed its desired rate of 20.0Hz
+[INFO] [1797754039.408623] [bt_navigator]: Begin navigating from current location to (4.41, -5.19)
+[INFO] [1797754051.390322] [planner_server]: Computed path with 286 poses
+[INFO] [1797754060.500565] [bt_navigator]: Begin navigating from current location to (7.51, 1.54)
+[INFO] [1797754077.883323] [controller_server]: Passing new path to controller.
+[INFO] [1797754080.222394] [bt_navigator]: Begin navigating from current location to (-6.34, 1.69)
+[INFO] [1797754088.555319] [controller_server]: Passing new path to controller.
+[INFO] [1797754091.662607] [amcl]: pose estimate updated
+[INFO] [1797754104.125949] [bt_navigator]: Goal succeeded
+[INFO] [1797754137.814933] [planner_server]: Computed path with 178 poses
+[INFO] [1797754139.275176] [controller_server]: Passing new path to controller.
+[INFO] [1797754169.531849] [amcl]: pose estimate updated
+[INFO] [1797754170.081420] [bt_navigator]: Begin navigating from current location to (0.14, -1.56)
+[INFO] [1797754180.661790] [planner_server]: Computed path with 343 poses

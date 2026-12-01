@@ -1,0 +1,47 @@
+[INFO] [1796720418.049588] [bt_navigator]: Begin navigating from current location to (2.81, 2.26)
+[INFO] [1796720452.045579] [amcl]: pose estimate updated
+[INFO] [1796720468.941222] [controller_server]: Passing new path to controller.
+[INFO] [1796720509.776658] [controller_server]: Passing new path to controller.
+[INFO] [1796720514.381011] [controller_server]: Passing new path to controller.
+[INFO] [1796720520.029544] [bt_navigator]: Goal succeeded
+[INFO] [1796720528.825319] [controller_server]: Passing new path to controller.
+[INFO] [1796720529.672253] [bt_navigator]: Goal succeeded
+[INFO] [1796720549.924970] [bt_navigator]: Goal succeeded
+[INFO] [1796720564.532462] [lidar_driver]: scan rate 10.0 Hz
+[INFO] [1796720577.120399] [bt_navigator]: Begin navigating from current location to (-4.65, -0.44)
+[INFO] [1796720579.263202] [lidar_driver]: scan rate 10.0 Hz
+[INFO] [1796720585.132017] [bt_navigator]: Goal succeeded
+[INFO] [1796720594.650410] [lidar_driver]: scan rate 10.0 Hz
+[INFO] [1796720615.900781] [controller_server]: Passing new path to controller.
+[INFO] [1796720617.500108] [lidar_driver]: scan rate 10.0 Hz
+[INFO] [1796720635.375171] [controller_server]: Passing new path to controller.
+[INFO] [1796720682.707038] [planner_server]: Computed path with 63 poses
+[INFO] [1796720710.602153] [lidar_driver]: scan rate 10.0 Hz
+[WARN] [1796720714.643996] [planner_server]: Planner took 1.3 s, longer than expected
+[INFO] [1796720716.193167] [bt_navigator]: Goal succeeded
+[INFO] [1796720717.617096] [amcl]: pose estimate updated
+[INFO] [1796720751.209683] [lidar_driver]: scan rate 10.0 Hz
+[INFO] [1796720758.095889] [amcl]: pose estimate updated
+[INFO] [1796720762.883672] [bt_navigator]: Goal succeeded
+[WARN] [1796720792.884000] [watchdog]: planner heartbeat missed
+[INFO] [1796720796.592341] [bt_navigator]: Goal succeeded
+[WARN] [1796720798.253806] [watchdog]: planner heartbeat missed
+[INFO] [1796720814.570168] [lidar_driver]: scan rate 10.0 Hz
+[INFO] [1796720818.787505] [planner_server]: Computed path with 231 poses
+[INFO] [1796720826.663875] [lidar_driver]: scan rate 10.0 Hz
+[INFO] [1796720829.132396] [controller_server]: Passing new path to controller.
+[INFO] [1796720837.972435] [controller_server]: Passing new path to controller.
+[INFO] [1796720848.161525] [bt_navigator]: Goal succeeded
+[INFO] [1796720853.256484] [controller_server]: Passing new path to controller.
+[INFO] [1796720855.109925] [bt_navigator]: Begin navigating from current location to (-2.27, -3.25)
+[INFO] [1796720860.598446] [bt_navigator]: Begin navigating from current location to (4.39, 1.49)
+[INFO] [1796720873.343296] [planner_server]: Computed path with 18 poses
+[INFO] [1796720881.299977] [bt_navigator]: Goal succeeded
+[INFO] [1796720895.247859] [amcl]: pose estimate updated
+[INFO] [1796720919.149781] [lidar_driver]: scan rate 10.0 Hz
+[INFO] [1796720921.549099] [amcl]: pose estimate updated
+[INFO] [1796720934.952699] [controller_server]: Passing new path to controller.
+[INFO] [1796720942.137050] [bt_navigator]: Goal succeeded
+[INFO] [1796720956.613565] [bt_navigator]: Goal succeeded
+[INFO] [1796720965.021911] [bt_navigator]: Goal succeeded
+[INFO] [1796720994.184976] [lidar_driver]: scan rate 10.0 Hz

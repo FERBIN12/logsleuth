@@ -1,0 +1,46 @@
+Dec  8 18:00:12 robot01 kernel: usb 1-1: new high-speed USB device number 191 using xhci_hcd
+Dec  8 18:00:27 robot01 CRON[4352]: (root) CMD (run-parts /etc/cron.hourly)
+Dec  8 18:00:29 robot01 systemd-timesyncd[2522]: Synchronized to time server 10.0.0.1:123.
+Dec  8 18:01:14 robot01 NetworkManager[7057]: <info> device (wlan0): supplicant interface state: completed
+Dec  8 18:01:14 robot01 systemd[8636]: Started Session 37 of user robot.
+Dec  8 18:02:19 robot01 CRON[4352]: (root) CMD (run-parts /etc/cron.hourly)
+Dec  8 18:02:21 robot01 systemd-timesyncd[2522]: Synchronized to time server 10.0.0.1:123.
+Dec  8 18:02:23 robot01 CRON[4352]: (root) CMD (run-parts /etc/cron.hourly)
+Dec  8 18:02:38 robot01 NetworkManager[7057]: <info> device (wlan0): supplicant interface state: completed
+Dec  8 18:03:01 robot01 systemd-timesyncd[2522]: Synchronized to time server 10.0.0.1:123.
+Dec  8 18:03:09 robot01 sshd[1043]: Accepted publickey for robot from 10.0.0.163 port 32351
+Dec  8 18:03:22 robot01 systemd[8636]: Started Session 334 of user robot.
+Dec  8 18:03:30 robot01 systemd-timesyncd[2522]: Synchronized to time server 10.0.0.1:123.
+Dec  8 18:03:36 robot01 NetworkManager[7057]: <info> device (wlan0): supplicant interface state: completed
+Dec  8 18:03:38 robot01 CRON[4352]: (root) CMD (run-parts /etc/cron.hourly)
+Dec  8 18:04:05 robot01 systemd-timesyncd[2522]: Synchronized to time server 10.0.0.1:123.
+Dec  8 18:04:13 robot01 systemd-timesyncd[2522]: Synchronized to time server 10.0.0.1:123.
+Dec  8 18:04:18 robot01 NetworkManager[7057]: <info> device (wlan0): supplicant interface state: completed
+Dec  8 18:04:20 robot01 systemd-timesyncd[2522]: Synchronized to time server 10.0.0.1:123.
+Dec  8 18:05:11 robot01 NetworkManager[7057]: <info> device (wlan0): supplicant interface state: completed
+Dec  8 18:05:17 robot01 systemd[8636]: Started Session 99 of user robot.
+Dec  8 18:05:22 robot01 systemd-timesyncd[2522]: Synchronized to time server 10.0.0.1:123.
+Dec  8 18:05:26 robot01 NetworkManager[7057]: <info> device (wlan0): supplicant interface state: completed
+Dec  8 18:05:40 robot01 systemd[8636]: Started Session 23 of user robot.
+Dec  8 18:05:41 robot01 systemd-timesyncd[2522]: Synchronized to time server 10.0.0.1:123.
+Dec  8 18:05:42 robot01 kernel: usb 1-1: new high-speed USB device number 206 using xhci_hcd
+Dec  8 18:05:56 robot01 sshd[1043]: Accepted publickey for robot from 10.0.0.473 port 58796
+Dec  8 18:06:00 robot01 kernel: e1000e 0000:00:1f.6 eth1: Link is Down
+Dec  8 18:06:00 robot01 systemd[8636]: Started Session 172 of user robot.
+Dec  8 18:06:08 robot01 systemd-timesyncd[2522]: Synchronized to time server 10.0.0.1:123.
+Dec  8 18:06:09 robot01 sshd[1043]: Accepted publickey for robot from 10.0.0.325 port 34366
+Dec  8 18:07:34 robot01 CRON[4352]: (root) CMD (run-parts /etc/cron.hourly)
+Dec  8 18:07:43 robot01 systemd[8636]: Started Session 15 of user robot.
+Dec  8 18:08:00 robot01 kernel: usb 1-1: new high-speed USB device number 229 using xhci_hcd
+Dec  8 18:08:00 robot01 kernel: usb 1-1: new high-speed USB device number 320 using xhci_hcd
+Dec  8 18:08:01 robot01 systemd[8636]: Started Session 116 of user robot.
+Dec  8 18:08:02 robot01 kernel: usb 1-1: new high-speed USB device number 124 using xhci_hcd
+Dec  8 18:08:04 robot01 NetworkManager[7057]: <info> device (wlan0): supplicant interface state: completed
+Dec  8 18:08:06 robot01 sshd[1043]: Accepted publickey for robot from 10.0.0.33 port 41529
+Dec  8 18:08:40 robot01 kernel: usb 1-1: new high-speed USB device number 350 using xhci_hcd
+Dec  8 18:08:58 robot01 sshd[1043]: Accepted publickey for robot from 10.0.0.12 port 39630
+Dec  8 18:09:10 robot01 kernel: usb 1-1: new high-speed USB device number 313 using xhci_hcd
+Dec  8 18:09:30 robot01 sshd[1043]: Accepted publickey for robot from 10.0.0.216 port 45100
+Dec  8 18:09:39 robot01 NetworkManager[7057]: <info> device (wlan0): supplicant interface state: completed
+Dec  8 18:09:42 robot01 CRON[4352]: (root) CMD (run-parts /etc/cron.hourly)
+Dec  8 18:09:54 robot01 NetworkManager[7057]: <info> device (wlan0): supplicant interface state: completed

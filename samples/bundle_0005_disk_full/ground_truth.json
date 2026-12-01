@@ -1,0 +1,23 @@
+{
+  "seed": 5,
+  "fault_type": "disk_full",
+  "root_line_ids": [
+    "app.log:21",
+    "app.log:22"
+  ],
+  "first_fault_id": "app.log:22",
+  "consequence_line_ids": [
+    "app.log:29",
+    "app.log:30",
+    "ros.log:32",
+    "ros.log:34",
+    "ros.log:35",
+    "ros.log:37"
+  ],
+  "herring_line_ids": [
+    "app.log:5",
+    "app.log:11",
+    "ros.log:8",
+    "ros.log:19"
+  ]
+}

@@ -1,0 +1,25 @@
+Dec 20 08:00:02 robot01 systemd-timesyncd[6554]: Synchronized to time server 10.0.0.1:123.
+Dec 20 08:01:36 robot01 sshd[3263]: Accepted publickey for robot from 10.0.0.26 port 32652
+Dec 20 08:01:41 robot01 systemd[3444]: Started Session 192 of user robot.
+Dec 20 08:02:10 robot01 kernel: usb 1-1: new high-speed USB device number 145 using xhci_hcd
+Dec 20 08:02:44 robot01 kernel: usb 1-1: new high-speed USB device number 149 using xhci_hcd
+Dec 20 08:03:07 robot01 systemd[3444]: Started Session 164 of user robot.
+Dec 20 08:03:20 robot01 sshd[3263]: Accepted publickey for robot from 10.0.0.108 port 34278
+Dec 20 08:03:24 robot01 CRON[5315]: (root) CMD (run-parts /etc/cron.hourly)
+Dec 20 08:03:26 robot01 sshd[3263]: Accepted publickey for robot from 10.0.0.183 port 59252
+Dec 20 08:03:34 robot01 kernel: usb 1-1: new high-speed USB device number 208 using xhci_hcd
+Dec 20 08:03:36 robot01 systemd[3444]: Started Session 86 of user robot.
+Dec 20 08:03:36 robot01 systemd-timesyncd[6554]: Synchronized to time server 10.0.0.1:123.
+Dec 20 08:03:38 robot01 NetworkManager[8494]: <info> device (wlan0): supplicant interface state: completed
+Dec 20 08:04:31 robot01 systemd[3444]: Started Session 364 of user robot.
+Dec 20 08:04:42 robot01 NetworkManager[8494]: <info> device (wlan0): supplicant interface state: completed
+Dec 20 08:05:56 robot01 kernel: usb 1-1: new high-speed USB device number 425 using xhci_hcd
+Dec 20 08:06:10 robot01 CRON[5315]: (root) CMD (run-parts /etc/cron.hourly)
+Dec 20 08:06:15 robot01 kernel: usb 1-1: new high-speed USB device number 95 using xhci_hcd
+Dec 20 08:06:26 robot01 NetworkManager[8494]: <info> device (wlan0): supplicant interface state: completed
+Dec 20 08:06:29 robot01 NetworkManager[8494]: <info> device (wlan0): supplicant interface state: completed
+Dec 20 08:06:57 robot01 sshd[3263]: Accepted publickey for robot from 10.0.0.96 port 45768
+Dec 20 08:07:48 robot01 kernel: usb 1-1: new high-speed USB device number 190 using xhci_hcd
+Dec 20 08:08:31 robot01 systemd-timesyncd[6554]: Synchronized to time server 10.0.0.1:123.
+Dec 20 08:09:22 robot01 kernel: usb 1-1: new high-speed USB device number 446 using xhci_hcd
+Dec 20 08:09:36 robot01 CRON[5315]: (root) CMD (run-parts /etc/cron.hourly)

@@ -1,0 +1,21 @@
+{
+  "seed": 3,
+  "fault_type": "dds_partition",
+  "root_line_ids": [
+    "syslog:28"
+  ],
+  "first_fault_id": "ros.log:28",
+  "consequence_line_ids": [
+    "app.log:29",
+    "ros.log:32",
+    "ros.log:33",
+    "ros.log:34",
+    "ros.log:35"
+  ],
+  "herring_line_ids": [
+    "app.log:17",
+    "app.log:20",
+    "ros.log:11",
+    "ros.log:25"
+  ]
+}

@@ -1,0 +1,40 @@
+2026-12-08T09:00:03.337Z INFO [fleet_client] heartbeat ok seq=161
+2026-12-08T09:00:36.754Z INFO [scheduler] job map_sync finished in 744 ms
+2026-12-08T09:00:41.844Z WARN [scheduler] job cleanup took 6 s
+2026-12-08T09:00:46.236Z INFO [api] GET /v1/status 200 303ms
+2026-12-08T09:01:33.468Z INFO [mqtt_bridge] published telemetry batch size=212
+2026-12-08T09:01:35.079Z INFO [api] GET /v1/status 200 796ms
+2026-12-08T09:01:40.820Z INFO [uploader] uploaded 449 records
+2026-12-08T09:01:46.601Z INFO [mqtt_bridge] published telemetry batch size=463
+2026-12-08T09:01:59.850Z WARN [config] parameter 'use_sim_time' is deprecated, use 'sim_time.enabled'
+2026-12-08T09:02:09.772Z WARN [fleet_client] DNS lookup slow (706 ms), retry succeeded
+2026-12-08T09:02:18.765Z INFO [fleet_client] heartbeat ok seq=6
+2026-12-08T09:02:20.220Z INFO [uploader] uploaded 251 records
+2026-12-08T09:02:27.231Z INFO [mqtt_bridge] published telemetry batch size=386
+2026-12-08T09:02:39.629Z WARN [mqtt_bridge] certificate expires in 20 days
+2026-12-08T09:03:03.088Z INFO [scheduler] job map_sync finished in 543 ms
+2026-12-08T09:03:17.053Z INFO [uploader] uploaded 200 records
+2026-12-08T09:03:21.738Z INFO [uploader] uploaded 90 records
+2026-12-08T09:04:22.974Z INFO [scheduler] job map_sync finished in 377 ms
+2026-12-08T09:05:07.484Z INFO [scheduler] job map_sync finished in 848 ms
+2026-12-08T09:05:15.785Z INFO [uploader] uploaded 268 records
+2026-12-08T09:05:16.255Z INFO [scheduler] job map_sync finished in 301 ms
+2026-12-08T09:05:22.335Z INFO [scheduler] job map_sync finished in 942 ms
+2026-12-08T09:05:47.384Z INFO [scheduler] job map_sync finished in 725 ms
+2026-12-08T09:06:02.282Z INFO [scheduler] job map_sync finished in 213 ms
+2026-12-08T09:06:10.746Z WARN [scheduler] worker pool exhausted: 8/8 threads blocked waiting on lock 'map_mutex' for 5.0 s
+2026-12-08T09:06:20.647Z ERROR [api] request /v1/plan timed out after 30 s
+2026-12-08T09:06:30.933Z INFO [fleet_client] heartbeat ok seq=347
+2026-12-08T09:06:46.040Z INFO [api] GET /v1/status 200 440ms
+2026-12-08T09:07:04.035Z INFO [fleet_client] heartbeat ok seq=169
+2026-12-08T09:07:42.625Z INFO [scheduler] job map_sync finished in 468 ms
+2026-12-08T09:07:46.751Z INFO [mqtt_bridge] published telemetry batch size=78
+2026-12-08T09:07:54.265Z INFO [uploader] uploaded 350 records
+2026-12-08T09:08:15.600Z INFO [mqtt_bridge] published telemetry batch size=208
+2026-12-08T09:08:48.623Z INFO [uploader] uploaded 123 records
+2026-12-08T09:08:49.970Z INFO [scheduler] job map_sync finished in 656 ms
+2026-12-08T09:08:54.972Z INFO [api] GET /v1/status 200 226ms
+2026-12-08T09:09:17.849Z INFO [scheduler] job map_sync finished in 241 ms
+2026-12-08T09:09:22.042Z INFO [scheduler] job map_sync finished in 571 ms
+2026-12-08T09:09:31.567Z INFO [uploader] uploaded 451 records
+2026-12-08T09:09:36.056Z INFO [scheduler] job map_sync finished in 280 ms

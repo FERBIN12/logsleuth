@@ -1,0 +1,22 @@
+{
+  "seed": 4,
+  "fault_type": "deadlock_timeout",
+  "root_line_ids": [
+    "app.log:25"
+  ],
+  "first_fault_id": "app.log:26",
+  "consequence_line_ids": [
+    "ros.log:26",
+    "ros.log:28",
+    "syslog:17",
+    "syslog:22",
+    "syslog:23"
+  ],
+  "herring_line_ids": [
+    "app.log:3",
+    "app.log:9",
+    "app.log:10",
+    "app.log:14",
+    "ros.log:20"
+  ]
+}
