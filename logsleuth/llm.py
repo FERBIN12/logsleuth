@@ -280,6 +280,8 @@ You investigate by calling ONE tool per turn. Tools:
 {tools}
 - finish(): stop when you have enough evidence for a root cause.
 Strategy: find what happened shortly BEFORE the first fault; warnings AFTER the first fault are usually consequences.
+Useful moves: timeline with level_min WARN, context around the first fault id, search for keywords, metric_series.
+Never repeat a call that is already in the notes; finish when you have evidence.
 Reply with ONLY a JSON object: {{"tool": "<name>", "args": {{...}}, "reason": "<short>"}}"""
 
 HYPO_SYSTEM = """You are the Hypothesizer agent of LogSleuth. From the investigation notes, propose up to 3 root-cause claims.
@@ -318,6 +320,7 @@ class LLMProvider(Provider):
         self.max_obs_chars = max_obs_chars
         self.sleep = sleep
         self.urlopen = urlopen
+        self.baseline_ctx = 12288
 
     def _chat(self, messages: list[dict], num_ctx: int) -> tuple[str, int, int]:
         raise NotImplementedError
@@ -370,7 +373,7 @@ class LLMProvider(Provider):
     def baseline(self, texts: dict[str, str]) -> dict:
         msgs = [{"role": "system", "content": BASELINE_SYSTEM.format(faults=_fault_doc())},
                 {"role": "user", "content": bundle_prompt_text(texts)}]
-        return self._ask_json(msgs, CLAIMS_SCHEMA, num_ctx=16384, tries=1)
+        return self._ask_json(msgs, CLAIMS_SCHEMA, num_ctx=self.baseline_ctx, tries=1)
 
 
 class OllamaProvider(LLMProvider):
@@ -383,7 +386,7 @@ class OllamaProvider(LLMProvider):
 
     def _chat(self, messages, num_ctx):
         payload = {"model": self.model, "messages": messages, "stream": False, "format": "json",
-                   "options": {"temperature": self.temperature, "num_ctx": num_ctx, "seed": 7}}
+                   "options": {"temperature": self.temperature, "num_ctx": num_ctx, "num_predict": 600, "seed": 7}}
         out = post_json(self.host + "/api/chat", payload, timeout=self.timeout, sleep=self.sleep, urlopen=self.urlopen,
                         usage=self.usage)
         return out.get("message", {}).get("content", ""), int(out.get("prompt_eval_count", 0)), int(out.get("eval_count", 0))

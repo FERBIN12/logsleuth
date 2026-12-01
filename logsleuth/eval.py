@@ -118,7 +118,8 @@ def summary_markdown(name: str, meta: dict, s: dict) -> str:
              "| system | top-1 acc | fault-type acc | citation precision | consequence confusion | latency mean (s) | LLM calls / bundle | tokens / bundle |",
              "|---|---|---|---|---|---|---|---|"]
     names = {"agent": "LogSleuth agent (tools + verifier)", "agent_no_verifier": "same claims, verifier off (ablation)",
-             "baseline": "single-prompt baseline"}
+             "baseline": "naive baseline: signature vote, no tools, no order" if meta["provider"] == "heuristic"
+             else "single-prompt baseline (whole bundle, no tools, no verifier)"}
     for key, label in names.items():
         if key not in s:
             continue

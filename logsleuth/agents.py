@@ -45,6 +45,8 @@ class Verifier:
         if not isinstance(cite, dict):
             return {"line_id": str(cite), "quote": "", "ok": False, "reason": "citation is not an object"}
         lid, quote = str(cite.get("line_id", "")).strip(), str(cite.get("quote", ""))
+        m = re.match(r"^`?([\w.\-/]+:\d+)\b", lid)  # models often copy "app.log:27 | ERROR | ..."; keep only the id
+        lid = m.group(1) if m else lid
         out = {"line_id": lid, "quote": quote, "ok": False}
         text = self.bundle.line_text(lid)
         if text is None:
