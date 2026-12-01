@@ -1,0 +1,31 @@
+# python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+
+# media
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.gif
+*.wav
+*.mp3
+media/
+
+# private planning notes
+PLAN.md
+STATE.md
+
+# secrets
+.env
+*.key
+
+# generated bundles (small curated samples live in samples/)
+bundles/
+generated/
